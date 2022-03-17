@@ -22,7 +22,7 @@ reboot
 ```
 yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools git
 ```
-4. Get full kernel source from online. For cp command
+4. Get full kernel source from online. 
 ```
 cd /usr/src/kernels
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.16.tar.xz
