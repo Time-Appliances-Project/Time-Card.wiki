@@ -114,6 +114,21 @@ https://github.com/torvalds/linux/blob/master/tools/testing/selftests/ptp/testpt
 ```
 ./testptp -d /dev/ptp1 -e -1 -i 1 
 ```
+### Check GPS is working
+* Use tio to make sure the GPS is sending messages
+```
+tio -b 115200 /dev/ttyS5
+```
+* Make sure the FPGA time is correct by checking NMEA
+```
+tio -b 115200 /dev/ttyS0
+```
+* Use a third party program to configure and interact with GNSS module
+  * [Python based Ublox GUI](https://pypi.org/project/PyGPSClient/)
 
-
-
+### Interact with SA53
+* Use timetickler.py
+```
+cd ~/Time-Appliance-Project/Time-Card/MAC/SA53
+python3 timetickler.py
+```
