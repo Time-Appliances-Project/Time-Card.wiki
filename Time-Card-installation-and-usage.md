@@ -63,7 +63,12 @@ make bzImage -j4; make modules -j4; make -j4;  make INSTALL_MOD_STRIP=1 modules_
 ```
 reboot
 ```
-9. Now kernel is up to date. Copy latest github for most up to date driver and build and install it
+9. Now kernel is up to date. Enable all uarts and reboot
+```
+grubby --update-kernel=ALL --args=8250.nr_uarts=8
+reboot
+```
+10. Copy latest github for most up to date driver and build and install it
 ```
 cd ~/Time-Appliance-Project/Time-Card/DRV/
 ./remake
@@ -93,7 +98,6 @@ Time Card is interfaced with via the sysfs. Newer cards can have any SMA be an i
 cd /sys/class/timecard/ocp0/
 ```
 Serial ports and PHC number can be found via dmesg or ls -l
-
 ### Outputs
 All possible outputs are available via available_sma_outputs
 ```
@@ -151,3 +155,9 @@ cd ~/Time-Appliance-Project/Time-Card/MAC/SA53
 python3 timetickler.py
 ```
 ### Upgrading the card
+* Use devlink to flash the firmware. 
+  * Hack cards use images from https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries
+```
+cp TimeCard.bin /lib/firmware
+devlink dev flash pci/0000:11:00.0 file TimeCard.bin
+```
