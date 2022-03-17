@@ -68,6 +68,12 @@ reboot
 grubby --update-kernel=ALL --args=8250.nr_uarts=8
 reboot
 ```
+Make sure this is actually picked up by the kernel next time you boot
+```
+cat /proc/cmdline
+[root@localhost Binaries]# cat /proc/cmdline
+BOOT_IMAGE=(hd1,gpt2)/vmlinuz-5.16.0 root=/dev/mapper/cs-root ro crashkernel=auto resume=/dev/mapper/cs-swap rd.lvm.lv=cs/root rd.lvm.lv=cs/swap rhgb quiet 8250.nr_uarts=8
+```
 10. Copy latest github for most up to date driver and build and install it
 ```
 cd ~/Time-Appliance-Project/Time-Card/DRV/
