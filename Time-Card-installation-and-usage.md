@@ -69,6 +69,24 @@ cd ~/Time-Appliance-Project/Time-Card/DRV/
 ./remake
 modprobe ptp_ocp
 ```
+What a good dmesg looks like
+```
+[ 1491.440223] 0000:02:00.0: ttyS5 at MMIO 0x70161000 (irq = 180, base_baud = 3125000) is a 16550A
+[ 1491.440278] 0000:02:00.0: ttyS6 at MMIO 0x70171000 (irq = 181, base_baud = 3125000) is a 16550A
+[ 1491.440322] 0000:02:00.0: ttyS7 at MMIO 0x70181000 (irq = 182, base_baud = 3125000) is a 16550A
+[ 1491.440362] 0000:02:00.0: ttyS0 at MMIO 0x70191000 (irq = 187, base_baud = 3125000) is a 16550A
+[ 1491.441702] xilinx_spi xilinx_spi.1024: at [mem 0x70310000-0x7031ffff], irq=186
+[ 1491.442678] spi-nor spi1024.0: n25q128a13 (16384 Kbytes)
+[ 1491.447310] pps pps1: new PPS source ptp2
+[ 1491.449374] ptp_ocp 0000:02:00.0: Version 1.2.0, clock PPS, device ptp2
+[ 1491.449388] ptp_ocp 0000:02:00.0: Time: 1647548640.775286647, in-sync
+[ 1491.449390] ptp_ocp 0000:02:00.0: version 8005
+[ 1491.449392] ptp_ocp 0000:02:00.0: regular image, version 32773
+[ 1491.449393] ptp_ocp 0000:02:00.0:  GNSS: /dev/ttyS5  @ 115200
+[ 1491.449394] ptp_ocp 0000:02:00.0: GNSS2: /dev/ttyS6  @ 115200
+[ 1491.449396] ptp_ocp 0000:02:00.0:   MAC: /dev/ttyS7  @  57600
+[ 1491.449399] ptp_ocp 0000:02:00.0:  NMEA: /dev/ttyS0  @ 115200
+````
 ## Time Card Usage
 Time Card is interfaced with via the sysfs. Newer cards can have any SMA be an input or output. 
 ```
@@ -132,3 +150,4 @@ tio -b 115200 /dev/ttyS0
 cd ~/Time-Appliance-Project/Time-Card/MAC/SA53
 python3 timetickler.py
 ```
+### Upgrading the card
