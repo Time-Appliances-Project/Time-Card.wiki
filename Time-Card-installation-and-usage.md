@@ -123,7 +123,7 @@ tio -b 115200 /dev/ttyS5
 ```
 tio -b 115200 /dev/ttyS0
 ```
-* Use a third party program to configure and interact with GNSS module
+* Use a third party program to configure and interact with GNSS module, requires monitor or VNC
   * [Python based Ublox GUI](https://pypi.org/project/PyGPSClient/)
 
 ### Interact with SA53
