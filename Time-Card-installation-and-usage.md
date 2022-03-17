@@ -9,7 +9,6 @@ In order to build the latest ocp_tap driver and use all the features on the Time
 ```
 cd ~
 git clone https://github.com/opencomputeproject/Time-Appliance-Project
-cd Time-Appliance-Project/Time-Card/DRV/
 ```
 
 2. Install the latest kernel keys and reboot
