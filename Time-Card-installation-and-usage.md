@@ -70,3 +70,7 @@ cd ~/Time-Appliance-Project/Time-Card/DRV/
 modprobe ptp_ocp
 ```
 ## Time Card Usage
+Time Card is interfaced with via the sysfs.
+```
+cd /sys/class/timecard/ocp0/
+```
