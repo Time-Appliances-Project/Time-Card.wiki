@@ -1,5 +1,5 @@
 ## System setup
-To use the time card, you'll a system with a PCIe slot :)
+To use the time card, you'll a system with a PCIe slot
 
 I typically use Centos for my setup, so my instructions will be for Centos.
 
