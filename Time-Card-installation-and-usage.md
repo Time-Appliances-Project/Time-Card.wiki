@@ -52,8 +52,8 @@ CONFIG_I2C_OCORES=m
 ```
 6a. Temporary debug step as of 3-17-2022, patch the kernel with these two patches to fix issues with FPGA SPI Flash update
 ```
-patch -p1 < 0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
-patch -p1 < 0001-spi-nor-Send-soft-reset-before-probing-flash.patch
+patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
+patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-before-probing-flash.patch
 ```
 7. Build and install this kernel
 ```
@@ -70,7 +70,50 @@ cd ~/Time-Appliance-Project/Time-Card/DRV/
 modprobe ptp_ocp
 ```
 ## Time Card Usage
-Time Card is interfaced with via the sysfs.
+Time Card is interfaced with via the sysfs. Newer cards can have any SMA be an input or output. 
 ```
 cd /sys/class/timecard/ocp0/
 ```
+Serial ports and PHC number can be found via dmesg or ls -l
+
+### Outputs
+All possible outputs are available via available_sma_outputs
+```
+cat available_sma_outputs
+10Mhz PHC MAC GNSS1 GNSS2 IRIG DCF GEN1 GEN2 GEN3 GEN4 GND VCC
+```
+* Output FPGA PPS on SMA
+```
+echo OUT: PHC >> sma1
+```
+* Output Atomic clock PPS on SMA
+```
+echo OUT: MAC >> sma1
+```
+* Output GPS Module's PPS on SMA
+```
+echo OUT: GNSS1 >> sma1
+```
+### Inputs
+All possible inputs are available via available_sma_inputs
+```
+cat available_sma_inputs
+10Mhz PPS1 PPS2 TS1 TS2 IRIG DCF TS3 TS4 FREQ1 FREQ2 FREQ3 FREQ4 None
+```
+* Use an SMA for Timestamping incoming signals
+```
+echo IN: TS1 >> sma1
+```
+* To read back Timestamps, use testptp. 
+  * Source available at these locations
+```
+https://www.mjmwired.net/kernel/Documentation/ptp/testptp.c
+https://github.com/torvalds/linux/blob/master/tools/testing/selftests/ptp/testptp.c
+```
+  * Read infinite timestamps (-1 , use a positive number for fixed event count) from Timestamper 1 (-i 1) from the Time Card (/dev/ptp1)
+```
+./testptp -d /dev/ptp1 -e -1 -i 1 
+```
+
+
+
