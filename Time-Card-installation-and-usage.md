@@ -156,7 +156,8 @@ tio -b 115200 /dev/ttyS0
 
 * Use gpsd
 ```
-gpsd /dev/ttyS5
+stty -F /dev/ttyS5 speed 115200
+gpsd -D 5 /dev/ttyS5
 cgps
 ```
 ### Interact with SA53
