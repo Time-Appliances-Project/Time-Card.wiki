@@ -148,6 +148,11 @@ tio -b 115200 /dev/ttyS0
 * Use a third party program to configure and interact with GNSS module, requires monitor or VNC
   * [Python based Ublox GUI](https://pypi.org/project/PyGPSClient/)
 
+* Use gpsd
+```
+gpsd /dev/ttyS5
+cgps
+```
 ### Interact with SA53
 * Use timetickler.py
 ```
