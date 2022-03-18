@@ -143,6 +143,12 @@ https://github.com/torvalds/linux/blob/master/tools/testing/selftests/ptp/testpt
 ./testptp -d /dev/ptp1 -e -1 -i 1 
 ```
 ### Check GPS is working
+* Use gpsd toolset (recommended)
+```
+stty -F /dev/ttyS5 speed 115200
+gpsd /dev/ttyS5
+cgps
+```
 * Use tio to make sure the GPS is sending messages
 ```
 tio -b 115200 /dev/ttyS5
@@ -154,12 +160,7 @@ tio -b 115200 /dev/ttyS0
 * Use a third party program to configure and interact with GNSS module, requires monitor or VNC
   * [Python based Ublox GUI](https://pypi.org/project/PyGPSClient/)
 
-* Use gpsd
-```
-stty -F /dev/ttyS5 speed 115200
-gpsd /dev/ttyS5
-cgps
-```
+
 ### Interact with SA53
 * Use timetickler.py
 ```
