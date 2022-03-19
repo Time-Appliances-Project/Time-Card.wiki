@@ -98,6 +98,21 @@ What a good dmesg looks like
 [ 1491.449396] ptp_ocp 0000:02:00.0:   MAC: /dev/ttyS7  @  57600
 [ 1491.449399] ptp_ocp 0000:02:00.0:  NMEA: /dev/ttyS0  @ 115200
 ````
+
+## Kernel installation (Raspberry Pi Compute Module) (WIP)
+https://www.raspberrypi.com/documentation/computers/linux_kernel.html
+
+CONFIG_NET_DEVLINK=y
+CONFIG_SERIAL_8250_NR_UARTS=8
+CONFIG_IRQ_POLL=y
+
+changed Kconfig in net to have DEVLINK enabled
+
+make oldconfig before doing build but after manually adding DEVLINK
+
+
+
+
 ## Time Card Usage
 Time Card is interfaced with via the sysfs. Newer cards can have any SMA be an input or output. 
 ```
