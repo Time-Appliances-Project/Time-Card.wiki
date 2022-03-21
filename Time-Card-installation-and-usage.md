@@ -174,6 +174,8 @@ tio -b 115200 /dev/ttyS0
 ```
 * Use a third party program to configure and interact with GNSS module, requires monitor or VNC
   * [Python based Ublox GUI](https://pypi.org/project/PyGPSClient/)
+  * yum install python3-tkinter
+  * https://www.linuxtechi.com/install-configure-vnc-server-centos8-rhel8/
 
 
 ### Interact with SA53
