@@ -3,6 +3,9 @@ To use the time card, you'll a system with a PCIe slot
 
 I typically use Centos for my setup, so my instructions will be for Centos.
 
+## BIOS Setting
+1. Enable Vt-D in the BIOS
+
 ## Kernel installation
 In order to build the latest ocp_tap driver and use all the features on the Time Card, I typically build the kernel from scratch.
 1. Copy latest github
