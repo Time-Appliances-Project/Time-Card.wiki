@@ -52,6 +52,9 @@ CONFIG_SPI_MEM=y
 CONFIG_SPI_XILINX=m
 CONFIG_I2C=y
 CONFIG_I2C_OCORES=m
+CONFIG_IKCONFIG=y
+CONFIG_IKCONFIG_PROC=y
+CONFIG_EEPROM_AT24=m
 ```
 6a. Temporary debug step as of 3-17-2022, patch the kernel with these two patches to fix issues with FPGA SPI Flash update
 ```
