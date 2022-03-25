@@ -5,8 +5,8 @@ I typically use Centos for my setup, so my instructions will be for Centos.
 
 ## BIOS Setting
 1. Enable the I/O virtualization of your CPU in the BIOS
-For Intel CPUs: Enable Vt-D or Vt-x
-For AMD CPUs: Enable IOMMU
+* For Intel CPUs: Enable Vt-D or Vt-x
+* For AMD CPUs: Enable IOMMU
 
 ## Kernel installation
 In order to build the latest ocp_tap driver and use all the features on the Time Card, I typically build the kernel from scratch.
