@@ -4,7 +4,7 @@ To use the time card, you'll a system with a PCIe slot
 I typically use Centos for my setup, so my instructions will be for Centos.
 
 ## BIOS Setting
-1. Enable the I/O virtualization of your CPU in the BIOS
+1. Enable the I/O virtualization of your CPU on the BIOS:
 * For Intel CPUs: Enable Vt-D or Vt-x
 * For AMD CPUs: Enable IOMMU
 
