@@ -195,7 +195,7 @@ yum install pygpsclient
 
 
 ### Interact with SA5x
-* For a new SA5x you must run the following commands at default baud rate of 57600
+* For a factory default SA5x you must run the following commands at default baud rate of 57600
 
 ```
 \{set,Disciplining,1}
