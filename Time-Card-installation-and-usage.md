@@ -194,7 +194,18 @@ yum install pygpsclient
 
 
 
-### Interact with SA53
+### Interact with SA5x
+* For a new SA5x you must run the following commands at default baud rate of 57600
+
+```
+\{set,Disciplining,1}
+\{set,PpsWidth,80000000}
+\{set,TauPps0,10000}
+\{set,PpsOffset,-30}
+\{set,DisciplineThresholdPps0,20}
+\{store}
+```
+
 * Use timetickler.py
 ```
 cd ~/Time-Appliance-Project/Time-Card/MAC/SA53
