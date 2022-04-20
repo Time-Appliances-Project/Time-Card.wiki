@@ -30,15 +30,15 @@ yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openss
 4. Get full kernel source from online. 
 ```
 cd /usr/src/kernels
-wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.16.tar.xz
-tar -xvf linux-5.16.tar.xz
-rm linux-5.16.tar.xz
-mv linux-5.16/ 5.16.0/
-cd 5.16.0/
+wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.17.4.tar.xz
+tar -xvf linux-5.17.4.tar.xz
+rm linux-5.17.4.tar.xz
+mv linux-5.17.4/ 5.17.4/
+cd 5.17.4/
 ```
 5. Copy existing kernel config to kernel source, edit the /boot/ file to whatever is the latest
 ```
-cp -v /boot/config-5.16.0-1.el8.elrepo.x86_64 .config
+cp -v /boot/config-5.17.4-1.el8.elrepo.x86_64 .config
 vim .config
 ```
 6. Change these kernel build parameters in .config 
@@ -61,7 +61,7 @@ Then do make oldconfig to add CONFIG_IKCONFIG_PROC=y. Answer y or m to all quest
 ```
 make oldconfig
 ```
-6a. Temporary debug step as of 3-17-2022, patch the kernel with these two patches to fix issues with FPGA SPI Flash update
+6a. ********SKIP FOR 5.17.4******** Temporary debug step as of 3-17-2022, patch the kernel with these two patches to fix issues with FPGA SPI Flash update
 ```
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-before-probing-flash.patch
