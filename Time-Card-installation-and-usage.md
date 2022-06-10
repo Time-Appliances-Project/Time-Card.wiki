@@ -189,7 +189,10 @@ tio -b 115200 /dev/ttyS0
 ```
 yum install python3
 yum install python3-tkinter
-yum install pygpsclient
+python3 -m pip install --upgrade pip
+python3 -m pip install --upgrade Pillow
+python3 -m pip install pygpsclient
+pygpsclient
 ```
 
 
