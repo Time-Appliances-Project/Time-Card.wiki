@@ -72,24 +72,26 @@ patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-
 ```
 7. Build and install this kernel
 ```
-make bzImage -j4; make modules -j4; make -j4;  make INSTALL_MOD_STRIP=1 modules_install; make install;
+make -j40 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
 ```
-8. Reboot
+8. Update grubby for the new kernel, make sure version matches here.
 ```
-reboot
-```
-9. Now kernel is up to date. Enable all uarts and reboot
-```
+grub2-mkconfig -o /boot/grub2/grub.cfg
+grubby --set-default /boot/vmlinuz-5.17.4
 grubby --update-kernel=ALL --args=8250.nr_uarts=8
+```
+9. Reboot
+```
 reboot
 ```
+10. Now kernel is up to date.
 Make sure this is actually picked up by the kernel next time you boot
 ```
 cat /proc/cmdline
 [root@localhost Binaries]# cat /proc/cmdline
 BOOT_IMAGE=(hd1,gpt2)/vmlinuz-5.16.0 root=/dev/mapper/cs-root ro crashkernel=auto resume=/dev/mapper/cs-swap rd.lvm.lv=cs/root rd.lvm.lv=cs/swap rhgb quiet 8250.nr_uarts=8
 ```
-10. Copy latest github for most up to date driver and build and install it
+11. Copy latest github for most up to date driver and build and install it
 ```
 cd ~/Time-Appliance-Project/Time-Card/DRV/
 ./remake
