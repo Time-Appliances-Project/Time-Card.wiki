@@ -25,7 +25,7 @@ reboot
 ```
 3. Install prereqs
 ```
-yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools git
+yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools git dwarves
 ```
 4. Get full kernel source from online. 
 ```
@@ -56,14 +56,18 @@ CONFIG_I2C=y
 CONFIG_I2C_OCORES=m
 CONFIG_IKCONFIG=y
 CONFIG_EEPROM_AT24=m
+CONFIG_SYSTEM_TRUSTED_KEYS=""
 ```
 Then do make oldconfig to add CONFIG_IKCONFIG_PROC=y. Answer y or m to all questions
 ```
 make oldconfig
 ```
-6a. ********SKIP FOR 5.17.4******** Temporary debug step as of 3-17-2022, patch the kernel with these two patches to fix issues with FPGA SPI Flash update
+6a. Patch the kernel to fix issues with FPGA SPI Flash update (temporary as of 19-Jul-2022)
 ```
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
+```
+6b. ********SKIP FOR 5.17.4 onwards******** Patch the kernel to fix issues with FPGA SPI Flash detection
+```
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-before-probing-flash.patch
 ```
 7. Build and install this kernel
