@@ -2,7 +2,7 @@ We have the Time Card working , but there is always room for improvement. Precis
 
 To contact and discuss further with us, you can 
 1. Use the Issues tab in this github repo
-2. Chat with us on the TAP discord, Time Appliances Project, https://discord.gg/V5rACZYC
+2. Chat with us on the TAP discord, Time Appliances Project, https://discord.gg/fp8EXfJDec
 
 
 # Software 
