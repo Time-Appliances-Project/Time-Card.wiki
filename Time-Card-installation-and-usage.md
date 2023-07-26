@@ -73,7 +73,7 @@ patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-
 ```
 7. Build and install this kernel
 ```
-make -j bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
+make -j5 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
 ```
 8. Update grubby for the new kernel, make sure version matches here.
 ```
