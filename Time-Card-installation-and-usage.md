@@ -17,6 +17,7 @@ git clone https://github.com/opencomputeproject/Time-Appliance-Project
 ```
 
 2. Install the latest kernel keys and reboot
+for CentOS
 ```
 yum -y install https://www.elrepo.org/elrepo-release-8.el8.elrepo.noarch.rpm
 yum config-manager --set-enabled powertools
@@ -72,7 +73,7 @@ patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-
 ```
 7. Build and install this kernel
 ```
-make -j40 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
+make -j bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
 ```
 8. Update grubby for the new kernel, make sure version matches here.
 ```
