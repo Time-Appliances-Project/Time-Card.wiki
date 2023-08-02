@@ -36,14 +36,14 @@ sudo apt-get install libncurses-dev flex bison openssl libssl-dev dkms libelf-de
 ```
 cd /usr/src/kernels
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
-tar -xvf linux-5.17.4.tar.xz
-rm linux-5.17.4.tar.xz
-mv linux-5.17.4/ 5.17.4/
-cd 5.17.4/
+tar -xvf linux-5.19.16.tar.xz
+rm linux-5.19.16.tar.xz
+mv linux-5.19.6/ 5.19.16/
+cd 5.19.16/
 ```
 5. Copy existing kernel config to kernel source, edit the /boot/ file to whatever is the latest
 ```
-cp -v /boot/config-5.17.4-1.el8.elrepo.x86_64 .config
+cp -v /boot/config-5.19.16-1.el8.elrepo.x86_64 .config
 vim .config
 ```
 6. Change these kernel build parameters in .config 
@@ -71,7 +71,7 @@ make oldconfig
 ```
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
 ```
-6b. ********SKIP FOR 5.17.4 onwards******** Patch the kernel to fix issues with FPGA SPI Flash detection
+6b. ********SKIP FOR 5.19.16 onwards******** Patch the kernel to fix issues with FPGA SPI Flash detection
 ```
 patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-before-probing-flash.patch
 ```
@@ -82,7 +82,7 @@ make -j5 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make instal
 8. Update grubby for the new kernel, make sure version matches here.
 ```
 grub2-mkconfig -o /boot/grub2/grub.cfg
-grubby --set-default /boot/vmlinuz-5.17.4
+grubby --set-default /boot/vmlinuz-5.19.16
 grubby --update-kernel=ALL --args=8250.nr_uarts=8
 ```
 9. Reboot
