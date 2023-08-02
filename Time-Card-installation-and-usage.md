@@ -24,9 +24,13 @@ yum config-manager --set-enabled powertools
 yum install epel-release
 dnf --enablerepo=elrepo-kernel install kernel-ml
 ```
-3. Install prereqs
+3. Install prereqs for CentOS
 ```
 yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools git dwarves
+```
+Install prereqs for Ubuntu
+```
+sudo apt-get install libncurses-dev flex bison openssl libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf zstd
 ```
 4. Get full kernel source from online. 
 ```
