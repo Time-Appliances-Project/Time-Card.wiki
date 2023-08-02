@@ -63,6 +63,22 @@ CONFIG_IKCONFIG=y
 CONFIG_EEPROM_AT24=m
 CONFIG_SYSTEM_TRUSTED_KEYS=""
 ```
+
+additionally for for Ubuntu
+```
+CONFIG_MODULE_SIG_KEY="certs/signing_key.pem"
+CONFIG_MODULE_SIG_KEY_TYPE_RSA=y
+# CONFIG_MODULE_SIG_KEY_TYPE_ECDSA is not set
+CONFIG_SYSTEM_TRUSTED_KEYRING=y
+CONFIG_SYSTEM_TRUSTED_KEYS=""
+CONFIG_SYSTEM_EXTRA_CERTIFICATE=y
+CONFIG_SYSTEM_EXTRA_CERTIFICATE_SIZE=4096
+CONFIG_SECONDARY_TRUSTED_KEYRING=y
+# CONFIG_SYSTEM_BLACKLIST_KEYRING is not set
+# end of Certificates for signature checking
+
+```
+
 Then do make oldconfig to add CONFIG_IKCONFIG_PROC=y. Answer y or m to all questions
 ```
 make oldconfig
