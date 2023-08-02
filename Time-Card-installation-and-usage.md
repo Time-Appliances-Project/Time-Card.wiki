@@ -35,7 +35,7 @@ sudo apt-get install libncurses-dev flex bison openssl libssl-dev dkms libelf-de
 4. Get full kernel source from online. 
 ```
 cd /usr/src/kernels
-wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.17.4.tar.xz
+wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
 tar -xvf linux-5.17.4.tar.xz
 rm linux-5.17.4.tar.xz
 mv linux-5.17.4/ 5.17.4/
