@@ -30,7 +30,7 @@ yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openss
 ```
 Install prereqs for Ubuntu
 ```
-sudo apt-get install libncurses-dev flex bison openssl libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf zstd
+sudo apt-get install libncurses-dev flex bison openssl vim libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf zstd
 ```
 4. Get full kernel source from online. 
 ```
