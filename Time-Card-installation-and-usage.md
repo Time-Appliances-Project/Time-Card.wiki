@@ -70,7 +70,6 @@ CONFIG_MODULE_SIG_KEY=""
 CONFIG_SYSTEM_TRUSTED_KEYS=""
 CONFIG_SYSTEM_REVOCATION_KEYS=""
 CONFIG_DEBUG_INFO_BTF=n
-
 ```
 
 Then do make oldconfig to add CONFIG_IKCONFIG_PROC=y. Answer y or m to all questions
