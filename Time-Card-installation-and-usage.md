@@ -182,6 +182,13 @@ echo IN: TS1 >> sma1
 ```
 https://www.mjmwired.net/kernel/Documentation/ptp/testptp.c
 https://github.com/torvalds/linux/blob/master/tools/testing/selftests/ptp/testptp.c
+
+https://unix.stackexchange.com/questions/725969/does-testptp-c-compile-for-anyone-else -> seems to be an issue soon
+
+wget https://raw.githubusercontent.com/torvalds/linux/master/tools/testing/selftests/ptp/testptp.c
+cp /usr/src/kernels/5.17.4/include/uapi/linux/ptp_clock.h /usr/include/linux/ptp_clock.h
+gcc testptp.c -lrt -o testptp
+
 ```
   * Read infinite timestamps (-1 , use a positive number for fixed event count) from Timestamper 1 (-i 1) from the Time Card (/dev/ptp1)
 ```
