@@ -10,6 +10,7 @@ I typically use Centos for my setup, so my instructions will be for Centos.
 
 ## Kernel installation
 In order to build the latest ocp_tap driver and use all the features on the Time Card, I typically build the kernel from scratch.
+If you want to avoid this step (patching the kernel), you can use Ubuntu 20.04.3 LTS or 22.04.3 LTS or anything newer by Canonical and jump directly to step 11.
 1. Copy latest github
 ```
 cd ~
