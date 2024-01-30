@@ -27,7 +27,7 @@ dnf --enablerepo=elrepo-kernel install kernel-ml
 ```
 3. Install prereqs for CentOS
 ```
-yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools git dwarves
+yum install -y ncurses-devel make gcc bc bison flex elfutils-libelf-devel openssl-devel grub2 i2c-tools patch git dwarves
 ```
 Install prereqs for Ubuntu
 ```
