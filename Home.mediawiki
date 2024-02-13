@@ -1,14 +1,10 @@
 ==Welcome==
 
-Welcome to the OCP Time Appliances Project wiki.
+:Welcome to the OCP Time Appliances Project wiki.
 
-This Project is open to the public and we welcome all those who would like to be involved.
+:This Project is open to the public and we welcome all those who would like to be involved.
 
-===Introduction===
-
-Time is one of the key elements to improve efficiency in a distributed system. Theoretically, the performance of a distributed system depends on the synchronization of its elements. Several industries such as telecom, mobile, power, industrial, professional audio and video and many more have embraced the need for highly accurate and more importantly reliable distribution and synchronization of time and frequency across packet networks. Although the use case scenario for each of the industries is different, they all share one common thing and that is, time synchronization. Since there is a diverse need for time synchronization across different industries, driven from different use cases and applications, managing the needs of this industry chain can become a challenge.
-
-===Scope===
+:Time is one of the key elements to improve efficiency in a distributed system. Theoretically, the performance of a distributed system depends on the synchronization of its elements. Several industries such as telecom, mobile, power, industrial, professional audio and video and many more have embraced the need for highly accurate and more importantly reliable distribution and synchronization of time and frequency across packet networks. Although the use case scenario for each of the industries is different, they all share one common thing and that is, time synchronization. Since there is a diverse need for time synchronization across different industries, driven from different use cases and applications, managing the needs of this industry chain can become a challenge.
 
 Time Appliances Project (TAP) aims to provide a platform to bring together the community, discuss, standardize and share technologies and solutions across industries with the datacenter applications and datacenter network infrastructure as the main interest. The project aims to bring together the community of datacenter operators, application developers, and equipment and semiconductor companies together to enable datacenter time-sensitive applications such as consistency in distributed systems, edge computing, AR/VR and IoT. These applications will greatly benefit from high accuracy, reliable, and scalable distribution and synchronization of time.
 
@@ -21,12 +17,12 @@ Datacenter applications are the primary target of time appliances project. In ad
 :Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
 ==Mission Statement==
-#Create specifications and references for '''Data Center Timing''' appliances, applications and networking infrastructure 
-#Promote openness in '''Timing Appliances''' and interfaces through open-source implementations
+:1. Create specifications and references for '''Data Center Timing''' appliances, applications and networking infrastructure 
+:2. Promote openness in '''Timing Appliances''' and interfaces through open-source implementations
 
 ==Project Leadership==
-*Project Lead: [mailto:ahmad.byagowi@ocproject.net Ahmad Byagowi, Ph.D.] (OCP TAP | META)
-*Incubation Committee: [mailto:elad.wind@ocproject.net Elad Wind] (OCP | NVIDIA)
+:- Project Lead: [mailto:ahmad.byagowi@ocproject.net Ahmad Byagowi, Ph.D.] (OCP TAP | META)
+:- Incubation Committee: [mailto:elad.wind@ocproject.net Elad Wind] (OCP | NVIDIA)
 
 ==Workstreams==
 {| class="wikitable sortable"
@@ -99,16 +95,17 @@ Datacenter applications are the primary target of time appliances project. In ad
 |}
 
 ==Get Involved==
-*[https://ocp-all.groups.io/g/OCP-TAP TAP Mailing List]
-*[https://www.opencompute.org/projects/time-appliances-project-tap OCP Projects Calendar]
-*[https://discord.gg/FkzE4GWmsS Join TAP Discord server]
+:- [https://ocp-all.groups.io/g/OCP-TAP TAP Mailing List]
+:- [https://www.opencompute.org/projects/time-appliances-project-tap OCP Projects Calendar]
+:- [https://discord.gg/FkzE4GWmsS Join TAP Discord server]
 
 ==Documents==
-*[https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/c6eee7bea1d297fe82bd18a7f38dfb1806ec1806.pdf Charter]
-*[https://github.com/opencomputeproject/Time-Appliance-Project TAP GitHub] 
-*[http://linkedin.com/company/ocp-tap TAP LinkedIn]
-*[https://www.facebook.com/ocptap TAP Facebook]
-*[https://drive.google.com/drive/folders/1EDE9Pj1eZj2sF7fUGOnVmwGTf4U6yonr?usp=sharing Google Drive Document Repository]
+:- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/c6eee7bea1d297fe82bd18a7f38dfb1806ec1806.pdf Charter]
+:- [https://github.com/opencomputeproject/Time-Appliance-Project TAP GitHub] 
+:- [http://linkedin.com/company/ocp-tap TAP LinkedIn]
+:- [https://www.facebook.com/ocptap TAP Facebook]
+:- [https://drive.google.com/drive/folders/1EDE9Pj1eZj2sF7fUGOnVmwGTf4U6yonr?usp=sharing Google Drive Document Repository]
+
 
 
 {| class="wikitable"
@@ -128,9 +125,9 @@ Datacenter applications are the primary target of time appliances project. In ad
 | [https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card v1] 
 | July 28, 2021
 |- 
-| [https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Software TAP Software]
+| [https://github.com/opencomputeproject/Time-Appliance-Project/raw/master/Precise-Time-API TAP Software]
 | Software
-| 
+| [https://github.com/opencomputeproject/Time-Appliance-Project/raw/master/Precise-Time-API/Precise%20Time%20API%201.0.docx v1]
 | July 28, 2021
 <!-- #2  -->
 |-
@@ -147,17 +144,18 @@ Datacenter applications are the primary target of time appliances project. In ad
 | style="text-align:center;" | '''#4'''
 | [https://www.opencompute.org/documents/ocp-tap-oscillator-spec-jan-8-2022-docx-pdf Classification and Measuring of Oscillators]
 | Spec
-| v1
+| [https://www.opencompute.org/documents/ocp-tap-oscillator-spec-jan-8-2022-docx-pdf v1]
 | January 8, 2022
 |}
 
 ==Regular Project Calls==
-*Wednesdays at 11am PST, starting on July 15th, 2020. Repeats every 2 weeks following that
+* Wednesdays at 11am PST, starting on July 15th, 2020. Repeats every 2 weeks following that
 
 Join the meeting from your computer, tablet or smartphone:
-*[https://opencompute-org.zoom.us/j/82085665807?pwd=cUwzaTh1UE9HZEpRRUsvVk5Db1NIQT09 Zoom Room Link]
+* [https://opencompute-org.zoom.us/j/82085665807?pwd=cUwzaTh1UE9HZEpRRUsvVk5Db1NIQT09 Zoom Room Link]
+* Meeting ID: 820 8566 5807
 
-Dial in:
+Dial in
 * +1 929 205 6099 US (New York)
 * +1 301 715 8592 US (Washington DC)
 * +1 312 626 6799 US (Chicago)
@@ -165,413 +163,491 @@ Dial in:
 * +1 346 248 7799 US (Houston)
 * +1 669 900 6833 US (San Jose)
 
-* Meeting ID: 820 8566 5807
-
 ===Upcoming Calls===
 {| class="wikitable sortable"
 |-
 !
 ! Date !! Topics !! Speakers 
+
+|-
+| #99
+| <font color="green">Apr-24, 2024</font>
+| <font color="green">T.B.D.</font>
+| <font color="green">Marty Boyd, Ph.D.</font>
+
+|-
+| #98
+| <font color="green">Apr-10, 2024</font>
+| <font color="green">Clock Coherence, from Terrestrial Microdatacenters to Alpha Centauri</font>
+| <font color="green">Paul Borrill, Ph.D.</font>
+
 |-
 | #97
 | <font color="green">Mar-27, 2024</font>
 | <font color="green">The future of UT1 vs UTC</font>
-| <font color="green">Patrizia Tavella</font>
+| <font color="green">Patrizia Tavella, Ph.D.</font>
+
 |-
 | #96
 | <font color="green">Mar-13, 2024</font>
 | <font color="green">What is Time?</font>
-| <font color="green">Demetrios Matsakis</font>
+| <font color="green">Demetrios Matsakis, Ph.D.</font>
+
 |-
 | #95
 | <font color="green">Feb-28, 2024</font>
-| <font color="green">Reliable, fast failure detection with deterministic interactions in datacenters</font>
+| <font color="green">Reliable, Fast Failure Detection with Deterministic Interactions in Datacenters</font>
 | <font color="green">Davide Rovelli</font>
 |-
 | #94
 | <font color="green">Feb-14, 2024</font>
-| <font color="green">Precision Time based Data Movement</font>
+| <font color="green">Precision Data Movement</font>
 | <font color="green">Dan Biederman</font>
-|-
-| #93
-| <font color="green">Jan-31, 2024</font>
-| <font color="green">GNSS augmented sub-ns precision timing and 4 constellation NMA</font>
-| <font color="green">Roel de Vries</font>
 |}
 
 ===Recordings from Past Calls===
 
+====2024====
 {| class="wikitable sortable" 
+
 |- 
-!
-! Date !! Topics !! Speakers !! Slides 
+! Index !! Date !! Topics !! Speakers !! Slides 
 |-
+|-
+| #93
+| Jan-31, 2024
+| [https://www.youtube.com/watch?v=jjrGzLxAqOo GNSS augmented sub-ns precision timing and 4 constellation NMA]
+| Roel de Vries
+| [https://drive.google.com/file/d/1pnoM8hpeWWqqJnSIA_2wSC5IJ0Ux6nLv/view?usp=sharing Slides]
 |-
 | #92
 | Jan-17, 2024
 | [https://www.youtube.com/watch?v=HkQCHocm2uU Let's talk Servos - Key to Synchronization]
 | Greg Armstrong
 | [https://drive.google.com/file/d/1h5P1aSmpeOw9jjzRnA9NmePsa1KB1yrl/view?usp=sharing Slides]
+
 |-
 | #91
 | Jan-03, 2024
 | [https://opencompute-org.zoom.us/rec/play/yaQoTC0p_O1BoD5teTp-fjILN0xcFk63jeBT6eg_38-nX-PPynd_9yXSQ6VXiWn0lywykmRNCKusCt2J.xfTJAbXEAGlSWkH7?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=rl0WP5G8_oGITMjiUVMN68noSiQ09kNV&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2Fa7aZ1CcfbS6vVSiNnJl8tW5P18PY4HWK9sdsZdN85rgKYLLhG0zKHv2cmtyFnNMK.VTWqgehs1rmPfHt_%3Fpwd%3Drl0WP5G8_oGITMjiUVMN68noSiQ09kNV Precision Timekeeping Applications Discussion for Optical Atomic Clocks]
 | Judith Olson, Ph.D.
 | [https://drive.google.com/file/d/1xnih8QwdoUMZ9akEeDFYrIOJ8OUYKJLd/view?usp=sharing Slides]
+
 |}
 
 ====2023====
 {| class="wikitable sortable" 
+
+
 |-
 | #90
 | Dec-20, 2023
 | [https://opencompute-org.zoom.us/rec/share/CHpK50G-nnNOj-NIcalGSa9ZDHCCWVSWzg61BwFghuO2_c4ns9VXcfoGr9XOr3M6.KPwSaKpRtXFdbLXH?startTime=1703098102000&pwd=BnBCNHz-j4AmSU5ZYK33-6eeqh1R95Fm Atomic Clocks – Quantum theory in action for 80 years and counting]
 | David Chandler
 | [https://drive.google.com/file/d/1toyLLtwsKgTuVTfydHN6WVdl_L9K3Ic7/view?usp=sharing Slides]
+
 |-
 | #89
 | Dec-06, 2023
 | [https://opencompute-org.zoom.us/rec/share/2lad12rw_dW-prbBT6981ROdLTeGEVkzVtsJOcxhawZA2vohHy4TzbZw7DcAmTil.mJiI83pXshw6ZMCc?pwd=BoYC9ve4zfFUPZw3-ltH7iHt3S3G4fkP 5G PNT Using TV Transmitters]
 | Stefan Maier
 | [https://drive.google.com/file/d/1_xuypHoWuIwGeze2a-fSZrpCwFGh_1hA/view?usp=drive_link Slides]
+
 |-
 | #88
 | Nov-22, 2023
 | [https://opencompute-org.zoom.us/rec/play/l65hnICrPXV3TaH4he_Naf2QJVOeufy3yJa4kclmCOrKRDJxueq2nf9UTXiTWD7unH8a5Lg9KXZIGpCr.aScLUz6Txz4y_OwM?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=lsn712xLW8RBYB-TWtHUKVgsekrtTwq-&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2FpYIZEUNsOemmiNflzqkwrdJOyiJoXVN3natjMk20YHGcMfMDtAO6SUTl4mc_eTuX.Z-I6encFATlB8nuw%3Fpwd%3Dlsn712xLW8RBYB-TWtHUKVgsekrtTwq- Avnu Alliance: TSN Testing & Certification programs] 
 | Dave Cavalcanti & Genio Kronauer
 | [https://drive.google.com/file/d/1PJOw1bpWK9vZ5RqJ9Tt3dEU6umRUv7kr/view?usp=drive_link Slides]
+
 |-
 | #87
 | Nov-08, 2023
 | [https://www.youtube.com/watch?v=AYLXprAF1Rs Pendulum: Sync your clocks with memory-safe NTP and PTP]
 | David Venhoek
 | [https://drive.google.com/file/d/1X2GUlF2qQBCjKnpFTr0D5u44oxG6FrpA/view?usp=sharing Slides]
+
 |-
 | #86
 | Oct-25, 2023
 | [https://www.youtube.com/watch?v=MOI1la4lcik Anomaly Detection in Raw GNSS Data]
 | Maksim Barodzka
 | [https://drive.google.com/file/d/1eIucIUHD9SJBMCE8lp8ki2ebrVRZCKKf/view?usp=drive_link Slides]
+
 |-
 | #85
 | Oct-11, 2023
 | [https://www.youtube.com/watch?v=czkOe3-Vl24 ÜberNIC: an Ethernet Adapter with CXL and PTM Support]
 | Seth Friedman
 | [https://drive.google.com/file/d/1Y7OoA4xQqerFP_NK3iVxv3Z3T6jm__Sl/view?usp=sharing Slides]
+
 |-
 | #84
 | Sep-27, 2023
 | [https://www.youtube.com/watch?v=JFzESUtzqes Resilient Time Systems]
 | Robert Lindauer
 | [https://drive.google.com/file/d/1w-CB2bqPBBM5u7He-0ci5KRP9XQDfZHi/view?usp=sharing Slides]
+
 |-
 | #83
 | Sep-13, 2023
 | [https://www.youtube.com/watch?v=C3oWbZ4tQPM Time in TigerBeetle]
 | Joran Dirk Greef
 | [https://drive.google.com/file/d/1-c9yAW3iFkCRzuD1NU9kP47Jy_ER_zZN/view?usp=sharing Slides]
+
 |-
 | #82
 | Sep-06, 2023
 | [https://www.youtube.com/watch?v=59NPCqKHEBk Precision Frequency Measurement over PCIe]
 | Julian St. James
 | [https://docs.google.com/presentation/d/1qTW_YAglMlAnUvz76P0BZidEhEjmL-5v/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+
 |-
 | #81
 | Aug-30, 2023
 | [https://www.youtube.com/watch?v=KdB6wCZR5hU Using Satelles LEO PNT to sync OCP-TAP applications]
 | Charlie Meyer
 | [https://drive.google.com/file/d/1Gg500QMU07DZsGzbFuZCI8_86pgqiQca/view?usp=sharing Slides]
+
 |-
 | #80
 | Aug-23, 2023
 | [https://www.youtube.com/watch?v=9OILFLV-Sfc Precision Time in the Last Centimeters with PCIe PTM: A Deeper Dive]
 | Kevin Stanton, Ph.D.
 | [https://docs.google.com/presentation/d/1e0Ls-H9d8yR4pjitUA0gvdg7iETZVhNe/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+
 |-
 | #79
 | Aug-16, 2023
 | [https://www.youtube.com/watch?v=sZO0Nxefpvw PTP Track Hound v2 - Central Monitoring Hub for Timing-Critical Infrastructure]
 | Thomas Behn
 | [https://drive.google.com/file/d/18KaVi2oLI3tRtlPRv6xERaBBFKbzPVNw/view?usp=sharing Slides]
+
 |-
 | #78
 | Aug-02, 2023
 | [https://www.youtube.com/watch?v=uDJ6W5SKM7I Digital Time Services]
 | Judah Levine, Ph.D.
 | [https://drive.google.com/file/d/1Xt7o4DZ8sAp8UGrd6hULQKxliUXmqEiT/view?usp=sharing Slides]
+
 |-
 | #77
 | Jul-19, 2023
 | [https://www.youtube.com/watch?v=f3lEPsk5nFk Quantum Time Transfer]
 | David Mitlyng
 | [https://drive.google.com/file/d/1Z9ma59EhhJ9aQpl8slKmCRFesHj78iVn/view?usp=sharing Slides]
+
 |-
 | #76
 | Jul-05, 2023
 | [https://www.youtube.com/watch?v=TbgU6OWXqI0 Secure Timing Architecture for Untrusted Edge Systems]
 | Fatima Anwar Ph.D.
 | [https://drive.google.com/file/d/1VBqPgoMPiuJbP3neGJ7G2xEy_hFhcRos/view?usp=drive_link Slides]
+
 |-
 | #75
 | Jun-21, 2023
 | [https://www.youtube.com/watch?v=K4M9MKCp1-8 The Network is The Clock: adding resilience at the network layer with vPRTC]
 | Christian Farrow
 | [https://drive.google.com/file/d/1k89IgcCAxQglaONoIRgjWAlOZFdpFL6-/view?usp=sharing Slides]
+
 |-
 | #74
 | Jun-07, 2023
 | [https://www.youtube.com/watch?v=M2fRqlKxrZA Brain's clock and Time Dissemination in the Body]
 | Oliver Rawashdeh, Ph.D.
 | [https://drive.google.com/file/d/1GiTpmssbvEoFKDV8PUiwb6ngRByP9LZt/view?usp=sharing Slides]
+
 |-
 | #73
 | May-24, 2023
 | [https://www.youtube.com/watch?v=9OLaBwWpYUo Cultivating Trust In Time]
 | Ya-Shian Li-Baboud
 | [https://drive.google.com/file/d/1Prf25gpgpOJAoPTeLuLGRlPDZHomE-th/view?usp=sharing Slides]
+
 |-
 | #72
 | May-10, 2023
 | [https://www.youtube.com/watch?v=UhuXRKVWdrY Jamming and Spoofing of GNSS Timing Devices]
 | Thomas Rødningen
 | [https://drive.google.com/file/d/1Dxia0kTfSHPBxuw-FscyLWtW5l-nBGw9/view?usp=sharing Slides]
+
 |-
 | #71
 | Apr-26, 2023
 | [https://www.youtube.com/watch?v=ACCXp0Zm1y4 PTP-based fbclock vs. HLC]
 | Lu Pan
 | [https://drive.google.com/file/d/1SV7Fvtdb9bau4s3Id4pqaNnJilWYIbxX/view?usp=sharing Slides]
+
 |-
 | #70
 | Apr-12, 2023
 | [https://www.youtube.com/watch?v=8zgnWOt5GZ0 PTM Round Table]
 | L. Johnsen, K. Stanton, W. Wasko, B. Wheeler 
 | [https://drive.google.com/file/d/1FcZT31S3GGhB-fxqKQ-_apV2vz38vFW8/view?usp=share_link Slides]
+
 |-
 | #69
 | Mar-29, 2023
 | [https://www.youtube.com/watch?v=o0ZUu0Ibw18 COTS based Jitterbug Timing Measurement System]
 | Myrick Wilbur, Ph.D.
 | [https://drive.google.com/file/d/1g9mI16YDC-ow8iHmxQcshURhTlWXvrcU/view?usp=sharing Slides]
+
 |-
 | #68
 | Mar-15, 2023
 | [https://www.youtube.com/watch?v=tVT8AADKcck Integrated acoustic resonators in commercial Fin-FET technology]
 | Dana Weinstein, Ph.D.
 | [https://drive.google.com/file/d/1cvhG04kgPhoSMuDkPzkwB8o6lr3i07Bn/view?usp=share_link Slides]
+
 |-
 | #67
 | Mar-01, 2023
 | [https://www.youtube.com/watch?v=m1DGZqmDHbU Timing Resilience and Security at the Core of GNSS Technology]
 | Gustavo Lopez
 | [https://drive.google.com/file/d/1TKM1c1qNhhr-HZAAqUqnxOKD7EA9mIEZ/view?usp=sharing Slides]
+
 |-
 | #66
 | Feb-15, 2023
 | [https://www.youtube.com/watch?v=C7k7ckGubT0 Trading off Consistency and Availability in Cyber-Physical Systems]
 | Edward A. Lee, Ph.D.
 | [https://drive.google.com/file/d/1vZ6XE6EtGG6bBenenfsHhCJae82MP6NF/view?usp=sharing Slides]
+
 |-
 | #65
 | Feb-01, 2023
 | [https://www.youtube.com/watch?v=8D1HYXl_4ug SyncESMC - an ITU-T G.781 Multi-Clock ESMC Implementation]
 | Vipin Sharma
 | [https://docs.google.com/presentation/d/17DaakAe6mvpIGzVCOMH31n1J9usw7JSb/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+
 |-
 | #64
 | Jan-18, 2023
 | [https://www.youtube.com/watch?v=JEUGI9GqbeA Overview of Timestamping and Synchronization Infrastructure at the Deutsche Boerse]
 | Georg Sauthoff, Ph.D.
 | [https://drive.google.com/file/d/1MV1HdF1Wmkp0q_tli0U966SZP1H5lahR/view?usp=sharing Slides]
+
 |-
 | #63
 | Jan-04, 2023
 | [https://www.youtube.com/watch?v=g7AssLqYOTE Time & Frequency Measurements with Picosecond Streaming Time-to-Digital Converters]
 | Helmut Fedder, Ph.D.
 | [https://drive.google.com/file/d/1W2w3_bueBM1nox2pU-3wEckSx5WW1N_9/view?usp=sharing Slides]
+
 |}
 
 ====2022====
 {| class="wikitable sortable" 
+
 |-
 | #62
 | Dec-21, 2022
 | [https://www.youtube.com/watch?v=yCciCdXmEKM Precision Timing for Digital Substations]
 | Fred Steinhauser, Ph.D.
 | [https://drive.google.com/file/d/1Im1Q5_ltfWVHkpWq9CRzuSWRBv3aJzsc/view?usp=sharing Slides]
+
 |-
 | #61
 | Dec-07, 2022
 | [https://www.youtube.com/watch?v=vevyOrs1Y_0 G-SINC: Global Synchronization Infrastructure for Network Clocks]
 | Marc Frei
 | [https://drive.google.com/file/d/1f8lCatOc5MZlx0GU5hqpiNJuFG9ejP1U/view?usp=sharing Slides]
+
 |-
 | #60
 | Nov-23, 2022
 | [https://www.youtube.com/watch?v=WiH4YyAjnHg Enabling Pico-Second Level Space-Time Synchronization]
 | Nobuyasu Shiga, Ph.D.
 | [https://drive.google.com/file/d/1GlD55agZARONkRA8AIzeky3tPP3dCQ59/view?usp=share_link Slides]
+
 |-
 | #59
 | Nov-09, 2022
 | [https://www.youtube.com/watch?v=7xuga7oyjqk Picosecond-Level Timing and Synchronization]
 | Jamil Abo-Shaeer, Ph.D.
 | [https://drive.google.com/file/d/1zbhtGYedFTii290_ZcaJnQP8-1tj09HH/view?usp=sharing Slides]
+
 |-
 | #58
 | Oct-26, 2022
 | [https://www.youtube.com/watch?v=GV84Ir5cbA8 The Current offerings of TCXOs, OCXOs and Rubidium Standards]
 | Kory Stone
 | [https://drive.google.com/file/d/1L2riFaMqAKX0bZJ5UIXxM9s8e8xkmGg9/view?usp=sharing Slides]
+
 |-
 | #57
 | Oct-12, 2022
 | [https://www.youtube.com/watch?v=rmvjPIjKgmc Resilient PNT Standards for Datacenters]
 | Guy Buesnel
 | [https://drive.google.com/file/d/1rX64Hra_6k-Ij-FgdzLa_8GmczkxS3sh/view?usp=sharing Slides]
+
 |-
 | #56
 | Sep-21, 2022
 | [https://www.youtube.com/watch?v=pPVos9lF1o8&ab_channel=OpenComputeProject Resilient Time for the Future]
 | Leon Lobo, Ph.D.
 | [https://drive.google.com/file/d/1m1WxhrXNNv7b5N0pkNLk_kCcoXL10MEX/view?usp=sharing Slides] 
+
 |-
 | #55
 | Sep-07, 2022
 | [https://transcripts.gotomeeting.com/#/s/1db8f5e5bec92926063f3c80f75307e89d4888f43be801cbdc8125c9cdca8f14 White Rabbit for Datacenters]
 | Benoit Rat
 | [https://drive.google.com/file/d/1p2wZeBY2RDcec9EnvfpqVcrAeuYFjB8N/view?usp=sharing Slides]
+
 |-
 | #54
 | Aug-24, 2022
 | [https://transcripts.gotomeeting.com/#/s/0571a3b3785e6e0dc4e1a7ac72388aa32e949a0c0fa9c97078ab3315c18d38f7 Time Transfer Across the Network: One Hop at a Time]
 | Thomas Kernen, Nir Nitzani, Bar Shapira
 | [https://drive.google.com/file/d/1iyhCawVWr0-Y3m0R6l--47IVtzF09E5_/view?usp=sharing Slides]
+
 |-
 | #53
 | Aug-10, 2022
 | [https://www.youtube.com/watch?v=1KOGS1lniaw Graham: Synchronizing Clocks by Leveraging Local Clock Properties]
 | Ali Najafi, Ph.D.
 | [https://docs.google.com/presentation/d/1CS9iPW5vJxjrSzh4c6xfhUCX1-a0uPlf/edit?usp=sharing Slides]
+
 |-
 | #52
 | Jul-27, 2022
 | [https://www.youtube.com/watch?v=0kQUM8zY1-w PTP Automation without Validation is just making mistakes faster]
 | Ariel Hendel
 | [https://drive.google.com/file/d/1vkZiaTappOJ8dCb9RiKolEl6xQL1EIFs/view?usp=sharing Slides]
+
 |-
 | #51
 | Jul-13, 2022
 | [https://www.youtube.com/watch?v=u_inH9yPVbE Window of Uncertainty]
 | Ahmad Byagowi, Ph.D.
 | [https://docs.google.com/presentation/d/1QOmwQz5O25e0QwsYo2osJLT8EapIcFxd/edit#slide=id.p1 Slides]
+
 |-
 | #50
 | Jun-29, 2022
 | [https://www.youtube.com/watch?v=4wseAJtkhr0 GNSS Time References]
 | Christian Voit
 | [https://drive.google.com/file/d/1jsEDGjpU3K5c5By7lxW3tIf-PR-vVmT7/view?usp=sharing Slides]
+
 |-
 | #49
 | Jun-15, 2022
 | [https://www.youtube.com/watch?v=lXmyyOLxxZ0 Time Sync in Time Aware Networks]
 | Dhiman Chowdhury
 | [https://drive.google.com/file/d/14Jf57pbHoOCM1vPP3BDdL6jUx0dalo-_/view?usp=sharing Slides]
+
 |-
 | #48
 | Jun-01, 2022
 | [https://www.youtube.com/watch?v=DsttQHsf9OI Advanced TimeCard and SyncModule for datacenter synchronization]
 | Nir Laufer
 | [https://docs.google.com/presentation/d/1f2kQ63WBQthrot0he5iLhSAHm2jcbRlt/edit?usp=sharing&ouid=115393317224397591365&rtpof=true&sd=true Slides]
+
 |-
 | #47
 | May-18, 2022
 | [https://www.youtube.com/watch?v=KEyEbqnDNuY GNSS Power over Fiber System]
 | Larry Conway
 | [https://drive.google.com/file/d/1xnctMrsKDJn7udxB-bincLFfz44gPglC/view?usp=sharing Slides]
+
 |-
 | #46
 | May-04, 2022
 | [https://www.youtube.com/watch?v=EWiCwTaiM1A Optical Timekeeping Efforts at NIST]
 | Jeff Sherman, Ph.D.
 | [https://drive.google.com/file/d/1X1URxxz4JZTdmAp4eiglpp07_03ygUwK/view?usp=sharing Slides]
+
 |-
 | #45
 | Apr-20, 2022
 | [https://www.youtube.com/watch?v=bBvfFCqzEC4 Precision Time Applications]
 | Dan Biederman
 | [https://drive.google.com/file/d/10t-jfT8sWCByCnVMNxT8vmRlSZS0a2di/view?usp=sharing Slides]
+
 |-
 | #44
 | Apr-06, 2022
 | [https://www.youtube.com/watch?v=heGeqkSzALs Digitized Clocking Technology, Achieving Time Sync Inside and Across a Distributed a Systems]
 | Petre Minciunescu, Ph.D.
 | [https://drive.google.com/file/d/1ikp-SQ2fzD19miCGQFvTa_0rtMmryK-U/view?usp=sharing Slides]
+
 |-
 | #43
 | Mar-23, 2022
 | [https://www.youtube.com/watch?v=93NQKXBIRKw Opening the FPGA code of the Time Card]
 | Sven Meier & Thomas Schaub
 | [https://drive.google.com/file/d/1vHgtRRjC_1AaNBZe0kBP1IawKhZ3fKR6/view?usp=sharing Slides]
+
 |-
 | #42
 | Mar-09, 2022
 | [https://www.youtube.com/watch?v=HvD3sXQTxVU Measuring and Monitoring Options for Time Sync Infrastructures]
 | Heiko Gerstung
 | [https://docs.google.com/presentation/d/1UT73AFPgdOfeFD8XAkt05CUIEngKynHO/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+
 |-
 | #41
 | Feb-23, 2022
 | [https://www.youtube.com/watch?v=PwowsxsOyQ4 A Continuous UTC; May We Get Rid of Leap Seconds?]
 | Patrizia Tavella, Ph.D.
 | [https://drive.google.com/file/d/1bXHs4EI1J9BRzkU4Z0pg0KCSwmfcOPT3/view?usp=sharing Slides]
+
 |-
 | #40
 | Feb-09, 2022
 | [https://www.youtube.com/watch?v=CAyN3RtO51A Getting Precision Time Synchronization to End Users]
 | Julian St. James
 | [https://drive.google.com/file/d/1ncZ-k72bzSsQoei4PPWyN0rWdt_0kOib/view?usp=sharing Slides]
+
 |-
 | #39
 | Jan-26, 2022
 | [https://www.youtube.com/watch?v=aAkKceA4UIk Using LEO Satellites for Time Synchronization]
 | Tyler Reid, Ph.D.
 | [https://drive.google.com/file/d/1HhNBkhQsh2ucdlxfKtlnPk7dhp4yNlpX/view?usp=sharing Slides]
+
 |-
 | #38
 | Jan-12, 2022
 | [https://www.youtube.com/watch?v=XiuAevnsWhQ Antenna Challenges for GNSS Receivers]
 | Daniel Suster
 | [https://drive.google.com/file/d/1PUiHj8_dsOOd6L3VnraldWSkbbajCXAF/view?usp=sharing Slides]
+
 |}
 
 ====2021====
 {| class="wikitable sortable" 
+
 |-
 | #37
 | Dec-15, 2021
 | [https://www.youtube.com/watch?v=JgHD1CU4Ycs PCIe PTM: Timing in the Last Inch]
 | Christopher Hall
 | [https://drive.google.com/file/d/1OKAOjRzZHlaNoHE7USXpOyIBU0_1EytU/view?usp=sharing Slides]
+
 |-
 | #36
 | Dec-01, 2021
 | [https://www.youtube.com/watch?v=oPTIp3qE2Gs Application of Physical Layer Synchronization/Syntonization in a Data Center Environment]
 | Med Belhadj, Ph.D.
 | [https://drive.google.com/file/d/1fle9tBnJfYL-Sg_PdHkfntxOSgLoos8n/view?usp=sharing Slides]
+
 |-
 | #35
 | Nov-17, 2021
 | [https://www.youtube.com/watch?v=7Ot420LJUDw Oscillator Workstream Update]
 | Gary Guist, Ph.D.
 | [https://drive.google.com/file/d/1k9ZTTYAqdyviUKSJd_JmM8CH3LKBPf5w/view?usp=sharing Slides]
+
 |-
 |#34
 | Nov-03, 2021
 | [https://www.youtube.com/watch?v=coa6OkTbD5M Time Service for the Virtual Entity]
 | Dotan Levi
 |
+
 |-
 |#33
 | Oct-20, 2021
@@ -579,65 +655,76 @@ Dial in:
 | Lasse Johnsen
 | [https://drive.google.com/file/d/1oWJqS68MjEFX-34LW7aHZ_QlOnBL-qnm/view?usp=sharing Slides]
 |-
+
 | #32
 | Oct-06, 2021
 | [https://www.youtube.com/watch?v=5jbUJeHaRBU Validating PTP follower clock accuracy]
 | Alon Regev
 | [https://drive.google.com/file/d/1BLqaCoF8tnZtwA-jlMmfs1_xNNCR8Nd8/view?usp=sharing Slides]
+
 |-
 | #31
 | Sep-22, 2021
 | [https://www.youtube.com/watch?v=nwbPtG6f7eI Transparent Clock and its Applications]
 | Amit Oren
 | [https://drive.google.com/file/d/1gB8uSXkX4OV7yNYUdg8JLFqNeYwYG3Et/view?usp=sharing Slides]
+
 |-
 | #30
 | Sep-08, 2021
 | [https://www.youtube.com/watch?v=vj2nM9N7F9g Miniaturized Rubidium Oscillator With The Lowest SWAP Based on Double Resonance]
 | Christian S. Ph.D., Stavros M. Ph.D., Jean-Arnold C
 | [https://drive.google.com/file/d/1Uap6vcQyrY-X9sWkjE3IZCxdaWHTnWET/view?usp=sharing Slides]
+
 |-
 | #29
 | Aug-25, 2021
 | [https://www.youtube.com/watch?v=MUhEbmjAweA Fearless Global Transactions using Clock Synchronization in CockroachDB]
 | Nathan VanBenschoten
 | [https://drive.google.com/file/d/1otcpgZa4eXwfkcTTRgiOT_SqrkogOeZh/view?usp=sharing Slides]
+
 |-
 | #28
 | Aug-11, 2021
 | [https://www.youtube.com/watch?v=4MAMxTgp-gg White Rabbit High Accuracy Timing]
 | Francisco Girela Lopez, Ph.D.
 | [https://drive.google.com/file/d/1lj6lauC6XSzPOqteTLr3M6aSRkKgufEO/view?usp=sharing Slides]
+
 |-
 | #27
 | Jul-28, 2021
 | [https://www.youtube.com/watch?v=AUU0A9gVkvw Sundial: Fault-tolerant Clock Synchronization for Datacenters]
 | Gautam Kumar & Yuliang Li, Ph.D.
 | [https://drive.google.com/file/d/11caMgoSODkOvsl2gNF-dGna3dNJXdrCX/view?usp=sharing Slides]
+
 |-
 | #26
 | Jul-14, 2021
 | [https://www.youtube.com/watch?v=NlZnbndnL_A Holdover Challenges in NIC Based Boundary Clocks]
 | Eyal Cohen
 | [https://docs.google.com/presentation/d/1AtLNeFJ-j1lYHvAYR4TOdZ48U9hh34WX/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+
 |-
 | #25
 | Jun-30, 2021
 | [https://www.youtube.com/watch?v=xu1EtozIakY GNSS Anti-Jamming and Spoof Mitigation]
 | Benoit Krummenacker
 | [https://drive.google.com/file/d/1PHNCSBq2IndOxIK29MsHthadiUbP9NcE/view?usp=sharing Slides]
+
 |-
 | #24
 | Jun-16, 2021
 | [https://www.youtube.com/watch?v=E-x939MMV3A Introduction to IEEE1588-2019]
 | Doug Arnold, Ph.D.
 | [https://drive.google.com/file/d/1tBimVperDldY4cIMY0wbjvVZYbvXCLjn/view?usp=sharing Slides]
+
 |-
 | #23
 | Jun-02, 2021
 | Introduction to MAC and CSACs
 | Robert Lutwak, Ph.D.
 | [https://drive.google.com/file/d/1VYnkZlWSSs66f9x9BA-5Nza-myv3w3Qz/view?usp=sharing Slides]
+
 |-
 | #22
 | May-19, 2021
@@ -698,6 +785,7 @@ Dial in:
 | Ahmad Byagowi, Ph.D.
 | [https://drive.google.com/file/d/1H16HOlaNx4C72A3odW-Lc4_F-yrDAi_M/view?usp=sharing Slides]
 |- 
+
 |}
 
 ====2020====
@@ -708,106 +796,120 @@ Dial in:
 | [https://www.youtube.com/watch?v=Niu5pQ6QZ88 Chip Scaled Atomic Clocks] 
 | John Kitching, Ph.D.
 | [https://drive.google.com/file/d/1wbp7ZlPDmCtxvjqx0dyiY8MA9jOz75bu/view?usp=sharing Slides]
+
 |-
 | #11
 | Dec-02, 2020
 | [https://www.youtube.com/watch?v=rVZbEKOE6jo Data Center PTP Profile, <B>Workstream #2</B> proposal]
 | Michel Ouellette
 |
+
 |-
 | #10 
 | Nov-18, 2020
 | [https://www.youtube.com/watch?v=-_cdud9nSgA Computer Timekeeping and Synchronization] 
 | Kevin Stanton, Ph.D. 
 | [https://drive.google.com/file/d/12J7785mAmjNo9TsI3jZ11-QuRsDDDIIO/view?usp=sharing Slides]
+
 |-
 | #09
 | Nov-04, 2020
 | [https://www.youtube.com/watch?v=rUDHKJCI3n4 Time Sync in TSNs] (History of TSN, IEEE 802.1AS Overview)
 | Hesham ElBakoury
 | [https://drive.google.com/file/d/1y1ds3bGuJcNRlHgVnmjQGeXhCfZ5sy4q/view?usp=sharing Slides]
+
 |-
 | #08
 | Oct-21, 2020
 | [https://www.youtube.com/watch?v=cUPv1Gdvv9A Starter's guide to ptp4l] 
 | Maciej Machnikowski
 | [https://drive.google.com/file/d/10GT5zVZTPChbUTnlSt9dbb4J0fesHBJi/view?usp=sharing Slides]
+
 |-
 | #07
 | Oct-07, 2020
 | [https://www.youtube.com/watch?v=FIuazsKx7VY&feature=youtu.be Timing card implementation] 
 | Ahmad Byagowi, Ph.D.
 |
+
 |-
 | #06
 | Sep-23, 2020
 | [https://www.youtube.com/watch?v=Xzh3JUzbz4I Practical Use Cases of Synchronized Clocks]
 | Georgi Chalakov
 |
+
 |-
 | #05
 | Sep-09, 2020
 | [https://www.youtube.com/watch?v=5XJXEztSDl4 Data Center PTP Profile, <B>Workstream #2</B> goals and draft spec] 
 | Michel Ouellette
 |
+
 |-
 | #04
 | Aug-26, 2020
 | [https://www.youtube.com/watch?v=vc1IUOw0Q4k Open Grandmaster (Open Time Server), <B>Workstream #1</B> goals and draft spec]
 | Oleg Obleukhov
 | 
+
 |-
 | #03
 | Aug-12, 2020
 | [https://www.youtube.com/watch?v=INEbH7Q_d1c TAP Vision as well as the impact of precision oscillator noise on PTP time error]
 | Dotan Levi
 | 
+
 |-
 | #02
 | Jul-29, 2020
 | [https://www.youtube.com/watch?v=t7eo3Aya35c Detailed Project Proposal and Discussion]
 | Michel Ouellette
 | 
+
 |-
 | #01
 | Jul-15, 2020
 | [https://www.youtube.com/watch?v=WmMM0b38mIM Proposal to launch OCP-TAP Incubation Project]
 | Ahmad Byagowi, Ph.D.
 | [https://drive.google.com/file/d/1WAUl4JVaakqCY8e7yZlQiz5j6NhMkHPb/view?usp=sharing Slides]  
+
 |}
 
 == Presentations & Events ==
-*[https://drive.google.com/file/d/1WAUl4JVaakqCY8e7yZlQiz5j6NhMkHPb/view?usp=sharing '''TAP Vision''' | Slides]
-*[https://drive.google.com/file/d/1LC5Ld0r3U7us_jvmKeD_ZpBJaA7Kk0O4/view?usp=sharing '''TAP Presentation''' | Slides]
+:- [https://drive.google.com/file/d/1WAUl4JVaakqCY8e7yZlQiz5j6NhMkHPb/view?usp=sharing '''TAP Vision''' | Slides]
+:- [https://drive.google.com/file/d/1LC5Ld0r3U7us_jvmKeD_ZpBJaA7Kk0O4/view?usp=sharing '''TAP Presentation''' | Slides]
 
 OCP Events 
-*2023 | OCP Global Summit | TAP Track
-*[https://www.opencompute.org/wiki/TAP_2023_OCP_Regional_Summit 2023 | OCP Regional Summit | TAP Track]
-*[https://www.opencompute.org/wiki/TAP_2022_OCP_Global_Summit 2022 | OCP Global Summit | TAP Track]
-*[https://www.opencompute.org/wiki/TAP_2022_OCP_Tech_Week 2022 | OCP Tech Talks | TAP Track]
-*[https://www.opencompute.org/wiki/TAP_2021_OCP_Global_Summit 2021 | OCP Global Summit | TAP Track]
-*[https://www.opencompute.org/wiki/TAP_2020_OCP_Tech_Week 2020 | OCP Tech Week | TAP Track]
+:- 2023 | OCP Global Summit | TAP Track
+:- [https://www.opencompute.org/wiki/TAP_2023_OCP_Regional_Summit 2023 | OCP Regional Summit | TAP Track]
+:- [https://www.opencompute.org/wiki/TAP_2022_OCP_Global_Summit 2022 | OCP Global Summit | TAP Track]
+:- [https://www.opencompute.org/wiki/TAP_2022_OCP_Tech_Week 2022 | OCP Tech Talks | TAP Track]
+:- [https://www.opencompute.org/wiki/TAP_2021_OCP_Global_Summit 2021 | OCP Global Summit | TAP Track]
+:- [https://www.opencompute.org/wiki/TAP_2020_OCP_Tech_Week 2020 | OCP Tech Week | TAP Track]
 
 GTC 
-*[https://drive.google.com/file/d/1RRjmGcaerDcjSKHzjfs9ob0XoldP03uQ/view?usp=sharing '''2021 GTC | Time Synchronization in Distributed Data Centers''' | Direct Video] | [https://www.nvidia.com/en-us/on-demand/session/gtcspring21-S31889/ Webpage] | [https://drive.google.com/file/d/1H8Q4S7darJyz_LTtQq_MykvzfhD_w_6I/view?usp=sharing Slides]
-*Impact of Oscillator Noise on PTP Time Error by SiTime | [https://drive.google.com/file/d/16EAy8Tl7SqosLlGSg5WKEA4nexWjUlAg/view?usp=sharing Slides Part 1] |  [https://drive.google.com/file/d/1Kc5JdHdd2nchxbXNGm2XyBj-pXUkHk9N/view?usp=sharing Slides Part 2]
+:- [https://drive.google.com/file/d/1RRjmGcaerDcjSKHzjfs9ob0XoldP03uQ/view?usp=sharing '''2021 GTC | Time Synchronization in Distributed Data Centers''' | Direct Video] | [https://www.nvidia.com/en-us/on-demand/session/gtcspring21-S31889/ Webpage] | [https://drive.google.com/file/d/1H8Q4S7darJyz_LTtQq_MykvzfhD_w_6I/view?usp=sharing Slides]
+
+.
+:- Impact of Oscillator Noise on PTP Time Error by SiTime | [https://drive.google.com/file/d/16EAy8Tl7SqosLlGSg5WKEA4nexWjUlAg/view?usp=sharing Slides Part 1] |  [https://drive.google.com/file/d/1Kc5JdHdd2nchxbXNGm2XyBj-pXUkHk9N/view?usp=sharing Slides Part 2]
 
 == TAP Media References == 
-*[https://vimeo.com/785878343 International Timing and Sync Forum 2022 interviewing Ahmad Byagowi]
-*[https://www.youtube.com/watch?v=RvnG-ywF6_s "It's About Time (PTP on the Raspberry Pi)"] video from [https://www.youtube.com/channel/UCR-DXc1voovS8nhAvccRZhg Jeff Geerling Youtube Channel] explains the effort on getting PTP on the Raspberry Pi
-*[https://www.youtube.com/watch?v=JK3eTGkX6qY&t=286s "Why is this PCIe Card RADIOACTIVE?"] video from [https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw Linus Tech Tips Youtube Channel] highlighting the TAP Time Card
-*[https://www.youtube.com/watch?v=tU0xC1ynaT8 "The most accurate Raspberry Pi clock IN THE WORLD! Can it do PTP?"] video from [https://www.youtube.com/channel/UCR-DXc1voovS8nhAvccRZhg Jeff Geerling Youtube Channel] highlighting the TAP Time Card
-*[https://www.youtube.com/watch?v=YKApDtJjXU4 "Put An Atomic Clock in Your PC - Open Source Time Card"] video from [https://www.youtube.com/channel/UCRjSO-juFtngAeJGJRMdIZw Gary Explains Youtube Channel] explains the TAP Time Card
-*[https://www.cnet.com/tech/computing/facebook-shares-its-time-card-atomic-clock-tech-to-speed-internet-services/ "Facebook shares its Time Card atomic clock tech to speed internet services"] article from C|Net
-*[https://developer.nvidia.com/blog/nvidia-supercharges-precision-timing-for-facebooks-next-generation-time-keeping/ "Supercharges Precision Timing for Facebook’s Next-Generation Time Keeping"] developer blog from NVIDIA
+:- [https://vimeo.com/785878343 International Timing and Sync Forum 2022 interviewing Ahmad Byagowi]
+:- [https://www.youtube.com/watch?v=RvnG-ywF6_s "It's About Time (PTP on the Raspberry Pi)"] video from [https://www.youtube.com/channel/UCR-DXc1voovS8nhAvccRZhg Jeff Geerling Youtube Channel] explains the effort on getting PTP on the Raspberry Pi
+:- [https://www.youtube.com/watch?v=JK3eTGkX6qY&t=286s "Why is this PCIe Card RADIOACTIVE?"] video from [https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw Linus Tech Tips Youtube Channel] highlighting the TAP Time Card
+:- [https://www.youtube.com/watch?v=tU0xC1ynaT8 "The most accurate Raspberry Pi clock IN THE WORLD! Can it do PTP?"] video from [https://www.youtube.com/channel/UCR-DXc1voovS8nhAvccRZhg Jeff Geerling Youtube Channel] highlighting the TAP Time Card
+:- [https://www.youtube.com/watch?v=YKApDtJjXU4 "Put An Atomic Clock in Your PC - Open Source Time Card"] video from [https://www.youtube.com/channel/UCRjSO-juFtngAeJGJRMdIZw Gary Explains Youtube Channel] explains the TAP Time Card
+:- [https://www.cnet.com/tech/computing/facebook-shares-its-time-card-atomic-clock-tech-to-speed-internet-services/ "Facebook shares its Time Card atomic clock tech to speed internet services"] article from C|Net
+:- [https://developer.nvidia.com/blog/nvidia-supercharges-precision-timing-for-facebooks-next-generation-time-keeping/ "Supercharges Precision Timing for Facebook’s Next-Generation Time Keeping"] developer blog from NVIDIA
 
 ===References & External Links=== 
-*[https://storage.googleapis.com/pub-tools-public-publication-data/pdf/45855.pdf '''Spanner''', TrueTime & The CAP Theorem] by Eric Brewer, Google
-*[https://www.usenix.org/conference/osdi20/presentation/li-yuliang '''Sundial''': Fault-tolerant Clock Synchronization for Datacenters] by Google Inc. and Harvard University
-*[http://www.dainf.cefetpr.br/~tacla/SDII/PracticalUseOfClocks.pdf Practical Uses of Synchronized Clocks in Distributed Systems] by Barbara Liskov 
-*[https://ocp-all.groups.io/g/OCP-TAP/attachment/2/0/nsdi18-geng.pdf Stanford Paper] 
-*[https://arxiv.org/pdf/2002.04269.pdf On Time Synchronization Issues in Time-Sensitive Networks with Regulators and Nonideal Clocks] 
-*[https://drive.google.com/file/d/11MFIk9WWJ-cmjj8uWifKQnefEKvdchZE/view?usp=sharing Accurate Network Clock Synchronization at Scale] 
-*[https://drive.google.com/file/d/1dpuhsC3aPNpJHD-iw0xq4K0cDjEMGG4q/view?usp=sharing Exploiting a Natural Network Effect for Scalable, Fine-grained Clock Synchronization] 
-*[https://drive.google.com/file/d/1OSdZfRiGYKSntjhorKdPtoP1ewQ_yKVW/view?usp=sharing SIMON: A Simple and Scalable Method for Sensing, Inference and Measurement in Data Center Networks] 
-*[https://www.opencompute.org/blog/open-compute-project-foundation-issues-new-guidelines-for-inclusiveness New Guidelines for Inclusiveness]
+:- [https://storage.googleapis.com/pub-tools-public-publication-data/pdf/45855.pdf '''Spanner''', TrueTime & The CAP Theorem] by Eric Brewer, Google
+:- [https://www.usenix.org/conference/osdi20/presentation/li-yuliang '''Sundial''': Fault-tolerant Clock Synchronization for Datacenters] by Google Inc. and Harvard University
+:- [http://www.dainf.cefetpr.br/~tacla/SDII/PracticalUseOfClocks.pdf Practical Uses of Synchronized Clocks in Distributed Systems] by Barbara Liskov 
+:- [https://ocp-all.groups.io/g/OCP-TAP/attachment/2/0/nsdi18-geng.pdf Stanford Paper] 
+:- [https://arxiv.org/pdf/2002.04269.pdf On Time Synchronization Issues in Time-Sensitive Networks with Regulators and Nonideal Clocks] 
+:- [https://drive.google.com/file/d/11MFIk9WWJ-cmjj8uWifKQnefEKvdchZE/view?usp=sharing Accurate Network Clock Synchronization at Scale] 
+:- [https://drive.google.com/file/d/1dpuhsC3aPNpJHD-iw0xq4K0cDjEMGG4q/view?usp=sharing Exploiting a Natural Network Effect for Scalable, Fine-grained Clock Synchronization] 
+:- [https://drive.google.com/file/d/1OSdZfRiGYKSntjhorKdPtoP1ewQ_yKVW/view?usp=sharing SIMON: A Simple and Scalable Method for Sensing, Inference and Measurement in Data Center Networks] 
+:- [https://www.opencompute.org/blog/open-compute-project-foundation-issues-new-guidelines-for-inclusiveness New Guidelines for Inclusiveness]
