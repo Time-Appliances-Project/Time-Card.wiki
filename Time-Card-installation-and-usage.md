@@ -34,6 +34,7 @@ Install prereqs for Ubuntu
 sudo apt-get install libncurses-dev flex bison openssl vim libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf zstd
 ```
 4. Get full kernel source from online. 
+for CentOS
 ```
 cd /usr/src/kernels
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
@@ -41,6 +42,14 @@ tar -xvf linux-5.19.16.tar.xz
 rm -rf linux-5.19.16.tar.xz
 mv linux-5.19.16/ 5.19.16/
 cd 5.19.16/
+```
+for Ubuntu
+```
+cd /usr/src/
+wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
+tar -xvf linux-5.19.16.tar.xz
+rm -rf linux-5.19.16.tar.xz
+cd linux-5.19.16/
 ```
 5. Copy existing kernel config to kernel source, edit the /boot/ file to whatever is the latest
 ```
