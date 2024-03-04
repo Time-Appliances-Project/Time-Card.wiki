@@ -132,6 +132,7 @@ cd ~/Time-Appliance-Project/Time-Card/DRV/
 ./remake
 modprobe ptp_ocp
 ```
+In addition, you can add ptp_ocp as well as i2c_xiic to the /etc/modules to make them automatically load on boot
 What a good dmesg looks like
 ```
 [ 1491.440223] 0000:02:00.0: ttyS5 at MMIO 0x70161000 (irq = 180, base_baud = 3125000) is a 16550A
