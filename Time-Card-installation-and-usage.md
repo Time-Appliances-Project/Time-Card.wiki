@@ -99,10 +99,21 @@ patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-
 make -j5 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
 ```
 8. Update grubby for the new kernel, make sure version matches here.
+
+for CentOS
 ```
 grub2-mkconfig -o /boot/grub2/grub.cfg
 grubby --set-default /boot/vmlinuz-5.19.16
 grubby --update-kernel=ALL --args=8250.nr_uarts=8
+```
+for Ubuntu
+Modify the GRUB_DEFAULT in /etc/default/grub to the following
+```
+GRUB_DEFAULT="Advanced options for Ubuntu>Ubuntu, with Linux 5.19.16"
+```
+then run
+```
+sudo update-grub
 ```
 9. Reboot
 ```
