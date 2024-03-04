@@ -34,6 +34,7 @@ Install prereqs for Ubuntu
 sudo apt-get install libncurses-dev flex bison openssl vim libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf zstd
 ```
 4. Get full kernel source from online. 
+
 for CentOS
 ```
 cd /usr/src/kernels
