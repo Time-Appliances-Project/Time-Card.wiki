@@ -21,7 +21,7 @@ If you want to avoid this step (patching the kernel), you can use Ubuntu 20.04.3
 
 0. Make sure system clock is current. To update your system clock from the internet use the following command:
 ```
-sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -d' ' -f5-8)Z"
+sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -d' ' -f5-8)Z" ; hwclock -w
 ```
 
 1. Copy latest github
