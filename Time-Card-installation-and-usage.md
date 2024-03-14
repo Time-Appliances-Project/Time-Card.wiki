@@ -60,9 +60,9 @@ cd 5.19.16/
 for Ubuntu
 ```
 cd /usr/src/
-wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
-tar -xvf linux-5.19.16.tar.xz
-rm -rf linux-5.19.16.tar.xz
+sudo wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
+sudo tar -xvf linux-5.19.16.tar.xz
+sudo rm -rf linux-5.19.16.tar.xz
 cd linux-5.19.16/
 ```
 5. Copy existing kernel config to kernel source, edit the /boot/ file to whatever is the latest
