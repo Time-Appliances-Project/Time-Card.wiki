@@ -74,7 +74,7 @@ vim .config
 6. Change these kernel build parameters in .config 
 ```
 CONFIG_I2C_XILINX=m
-CONFIG_MTD=m
+CONFIG_MTD=y
 CONFIG_MTD_SPI_NOR=m
 CONFIG_SPI=y
 CONFIG_SPI_ALTERA=m
