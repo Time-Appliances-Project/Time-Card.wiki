@@ -71,6 +71,18 @@ cd linux-5.19.16/
 cp -v /boot/config-5.19.16-1.el8.elrepo.x86_64 .config
 vim .config
 ```
+
+if you are adding TGPIO support, make sure you patch the source as well
+
+```
+sudo patch -p1 < ~/Time-Aware-GPIO-Support-main/linux-kernel-patch/tgpio-kernel-5_19_16-static.patch
+```
+
+then run make prepare and press enter on all the selections
+```
+sudo make prepare
+```
+
 6. Change these kernel build parameters in .config 
 ```
 CONFIG_I2C_XILINX=m
@@ -89,6 +101,12 @@ CONFIG_EEPROM_AT24=m
 CONFIG_SYSTEM_TRUSTED_KEYS=""
 ```
 
+if you are enabling TGPIO and PTM, select the following in addition
+```
+CONFIG_PTP_INTEL_PMC_TGPIO=y
+CONFIG_PCIE_PTM=y
+```
+
 additionally for for Ubuntu
 ```
 CONFIG_SYSTEM_TRUSTED_KEYS=""
@@ -96,18 +114,8 @@ CONFIG_SYSTEM_REVOCATION_KEYS=""
 CONFIG_DEBUG_INFO_BTF=n
 ```
 
-Then do make oldconfig to add CONFIG_IKCONFIG_PROC=y. Answer y or m to all questions
-```
-make oldconfig
-```
-6a. Patch the kernel to fix issues with FPGA SPI Flash update (temporary as of 19-Jul-2022)
-```
-patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-xilinx-Inhibit-transmitter-while-filling-TX-FIFO.patch
-```
-6b. ********SKIP FOR 5.19.16 onwards******** Patch the kernel to fix issues with FPGA SPI Flash detection
-```
-patch -p1 < ~/Time-Appliance-Project/Time-Card/DRV/0001-spi-nor-Send-soft-reset-before-probing-flash.patch
-```
+run make prepare again and select "y" for CONFIG_IKCONFIG_PROC and select default (just press Enter) for any other question
+
 7. Build and install this kernel
 ```
 make -j5 bzImage modules;  make INSTALL_MOD_STRIP=1 modules_install; make install;
