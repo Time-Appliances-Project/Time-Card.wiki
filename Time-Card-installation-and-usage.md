@@ -293,3 +293,10 @@ python3 timetickler.py
 cp TimeCard.bin /lib/firmware
 devlink dev flash pci/0000:11:00.0 file TimeCard.bin
 ```
+### Time Card with PTM support
+For most Time Card versions FPGA images with PTM support are available:
+
+* SOM with 100T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe
+* SOM with 200T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe200T
+* Production/Celestica: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/FPGA/Binary/Production/Binaries/LitePCIe
+
