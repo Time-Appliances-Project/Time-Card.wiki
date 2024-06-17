@@ -293,14 +293,14 @@ python3 timetickler.py
 cp TimeCard.bin /lib/firmware
 devlink dev flash pci/0000:11:00.0 file TimeCard.bin
 ```
-### Time Card with PTM support FPGA binaries
+### FPGA binaries with PTM Support
 For most Time Card versions FPGA images with PTM support are available:
 
 * SOM with 100T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe
 * SOM with 200T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe200T
 * Production/Celestica: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/FPGA/Binary/Production/Binaries/LitePCIe
 
-### Time Card PTM support Linux driver
+### Linux driver with PTM Support
 For PTM support, the driver included in the mainstream Linux kernel will not work (host may not boot).
 
 Blacklisting ptp_ocp helps the system boot without the kernel driver.
@@ -310,6 +310,22 @@ Blacklisting ptp_ocp helps the system boot without the kernel driver.
 3. Compile the latest ptp_ocp driver with `./remake`
 4. Load the driver with `insmod ptp_ocp.ko`
 
+### Testing PTM 
+
+To test PTM, the host must also support PTM. 
+
+Also make sure you have a newer version of linuxptp installed. (e.g. v4.3 https://github.com/richardcochran/linuxptp/releases/tag/v4.3).
+
+Other time services should be stopped.
+
+Following commands can be used:
+```
+sudo systemctl stop systemd-timesyncd.service
+sudo phc_ctl /dev/ptp2 set
+sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
+```
+
+With correct working PTM the print out of phy2sys should show delay 0 +/-.
 
 
 
