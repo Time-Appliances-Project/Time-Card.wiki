@@ -303,8 +303,9 @@ For most Time Card versions FPGA images with PTM support are available:
 ### Linux driver with PTM Support
 For PTM support, the driver included in the mainstream Linux kernel will not work (host may not boot).
 
-Blacklisting ptp_ocp helps the system boot without the kernel driver.
+Blacklisting ptp_ocp helps the system boot without the mainstream Linux kernel driver. 
 
+With an updated and correctly loaded driver PTM is supported:
 1. Get the latest version from git:https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/DRV
 2. Change to the directory of the driver `cd ~/Time-Appliance-Project/Time-Card/DRV/`
 3. Compile the latest ptp_ocp driver with `./remake`
@@ -325,7 +326,7 @@ sudo phc_ctl /dev/ptp2 set
 sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
 ```
 
-With correct working PTM the print out of phy2sys should show delay 0 +/-.
+With correct working PTM the print out of phy2sys should show **delay 0 +/-**.
 
 
 
