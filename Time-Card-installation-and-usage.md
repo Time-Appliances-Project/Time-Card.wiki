@@ -308,7 +308,7 @@ Blacklisting ptp_ocp helps the system boot without the kernel driver.
 1. Get the latest version from git:https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/DRV
 2. Change to the directory of the driver `cd ~/Time-Appliance-Project/Time-Card/DRV/`
 3. Compile the latest ptp_ocp driver with `./remake`
-4. Load the driver with `insmode ptp_ocp.ko`
+4. Load the driver with `insmod ptp_ocp.ko`
 
 
 
