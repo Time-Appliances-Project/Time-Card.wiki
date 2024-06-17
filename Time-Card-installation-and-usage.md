@@ -303,7 +303,10 @@ For most Time Card versions FPGA images with PTM support are available:
 ### Linux driver with PTM Support
 For PTM support, the driver included in the mainstream Linux kernel will not work (host may not boot).
 
-Blacklisting ptp_ocp helps the system boot without the mainstream Linux kernel driver. 
+Blacklisting ptp_ocp helps the system boot without the mainstream Linux kernel driver:
+1. open /etc/modprobe.d/blacklist.conf
+2. add the entry **blacklist ptp_ocp**
+
 
 With an updated and correctly loaded driver PTM is supported:
 1. Get the latest version from git:https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/DRV
