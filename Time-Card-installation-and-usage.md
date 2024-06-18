@@ -294,22 +294,27 @@ cp TimeCard.bin /lib/firmware
 devlink dev flash pci/0000:11:00.0 file TimeCard.bin
 ```
 ### FPGA binaries with PTM Support
-For most Time Card versions FPGA images with PTM support are available:
+**The FPGA binaries with PTM support require an updated Linux driver. The mainstream Linux kernel driver won't work.**
 
+For most Time Card versions FPGA images with PTM support are available:
 * SOM with 100T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe
 * SOM with 200T FPGA: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/SOM/FPGA/Binaries/LitePCIe200T
 * Production/Celestica: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/FPGA/Binary/Production/Binaries/LitePCIe
 
+
 ### Linux driver with PTM Support
 For PTM support, the driver included in the mainstream Linux kernel will not work (host may not boot).
+Therefore, it makes sense to update the driver before updating the FPGA binaries. 
 
-Blacklisting ptp_ocp helps the system boot without the mainstream Linux kernel driver:
-1. open /etc/modprobe.d/blacklist.conf
-2. add the entry **blacklist ptp_ocp**
+If the system no longer boots, blacklisting ptp_ocp will help the system boot without the mainstream Linux kernel driver:
+1. Remove the Time Card and boot the system
+2. open /etc/modprobe.d/blacklist.conf
+3. add the entry **blacklist ptp_ocp**
+4. Install the Time Card again 
 
 
-With an updated and correctly loaded driver PTM is supported:
-1. Get the latest version from git:https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/DRV
+With an updated and correctly loaded driver, PTM is supported:
+1. Get the latest version from git: https://github.com/opencomputeproject/Time-Appliance-Project/tree/master/Time-Card/DRV
 2. Change to the directory of the driver `cd ~/Time-Appliance-Project/Time-Card/DRV/`
 3. Compile the latest ptp_ocp driver with `./remake`
 4. Load the driver with `insmod ptp_ocp.ko`
