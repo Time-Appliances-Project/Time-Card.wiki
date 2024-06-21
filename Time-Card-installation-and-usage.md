@@ -53,7 +53,7 @@ for CentOS
 cd /usr/src/kernels
 wget https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.19.16.tar.xz
 tar -xvf linux-5.19.16.tar.xz
-rm -rf linux-5.19.16.tar.xz
+rm linux-5.19.16.tar.xz
 mv linux-5.19.16/ 5.19.16/
 cd 5.19.16/
 ```
