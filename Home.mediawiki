@@ -21,8 +21,12 @@ Datacenter applications are the primary target of time appliances project. In ad
 :2. Promote openness in '''Timing Appliances''' and interfaces through open-source implementations
 
 ==Project Leadership==
-:- Project Lead: [mailto:ahmad.byagowi@ocproject.net Ahmad Byagowi, Ph.D.] (OCP TAP | META)
-:- Incubation Committee: [mailto:elad.wind@ocproject.net Elad Wind] (OCP | NVIDIA)
+:- Project Lead: [mailto:ahmad.byagowi@ocproject.net Ahmad Byagowi, Ph.D.] (OCPTAP | Meta)
+:- Incubation Committee: [mailto:elad.wind@ocproject.net Elad Wind] (OCP | Nvidia)
+
+==Liaisons==
+:- IEEE-IC Liaison: [mailto:rodney.cummings@keysight.com Rodney Cummings] (Keysight)
+:- ITU-T Liaison: [mailto:stefano.ruffini@calnexsol.com Stefano Ruffini] (Calnex)
 
 ==Workstreams==
 {| class="wikitable sortable"
@@ -90,6 +94,13 @@ Datacenter applications are the primary target of time appliances project. In ad
 | [https://www.opencompute.org/wiki/PTM_Readiness Precision Time Measurement Readiness Status]
 | List of Hardware and Software with Precision Time Measurement Support
 | [mailto:kevin.b.stanton@gmail.com Kevin Stanton, Ph.D.] <br> [mailto:julianstj@fb.com Julian St. James]
+|
+| Work in progress
+|-
+| [https://www.opencompute.org/wiki/Academia_Industry_Engagement #10]
+| [https://www.opencompute.org/wiki/Academia_Industry_Engagement Time Synchronization Industry-Academia workstream (TSIAW)]
+| Academic and Industry Engagement for Advancement of Precision Time Applications
+| [mailto:Dan.Biederman@intel.com Dan Biederman] <br> [mailto:helbakoury@gmail.com.com Hesham Albakoury]
 |
 | Work in progress
 |}
@@ -170,39 +181,23 @@ Dial in
 ! Date !! Topics !! Speakers 
 
 |-
-| #99
-| <font color="green">Apr-24, 2024</font>
-| <font color="green">T.B.D.</font>
-| <font color="green">Marty Boyd, Ph.D.</font>
+| #110
+| <font color="green">Sep-11, 2024</font>
+| <font color="green">Free-space optical time transfer: Principles and Applications</font>
+| <font color="green">Emily Caldwell, Ph.D.</font>
 
 |-
-| #98
-| <font color="green">Apr-10, 2024</font>
-| <font color="green">Clock Coherence, from Terrestrial Microdatacenters to Alpha Centauri</font>
-| <font color="green">Paul Borrill, Ph.D.</font>
+| #109
+| <font color="green">Aug-28, 2024</font>
+| <font color="green">Time-Based Computation in LLMs using SNNs</font>
+| <font color="green">Jason Eshraghian, Ph.D.</font>
 
 |-
-| #97
-| <font color="green">Mar-27, 2024</font>
-| <font color="green">The future of UT1 vs UTC</font>
-| <font color="green">Patrizia Tavella, Ph.D.</font>
+| #108
+| <font color="green">Aug-14, 2024</font>
+| <font color="green">Hybrid Machine Learning Fusion Architecture for PNT Situational Awareness</font>
+| <font color="green">Stanley Radzevicius, Ph.D.</font>
 
-|-
-| #96
-| <font color="green">Mar-13, 2024</font>
-| <font color="green">What is Time?</font>
-| <font color="green">Demetrios Matsakis, Ph.D.</font>
-
-|-
-| #95
-| <font color="green">Feb-28, 2024</font>
-| <font color="green">Reliable, Fast Failure Detection with Deterministic Interactions in Datacenters</font>
-| <font color="green">Davide Rovelli</font>
-|-
-| #94
-| <font color="green">Feb-14, 2024</font>
-| <font color="green">Precision Data Movement</font>
-| <font color="green">Dan Biederman</font>
 |}
 
 ===Recordings from Past Calls===
@@ -213,6 +208,92 @@ Dial in
 |- 
 ! Index !! Date !! Topics !! Speakers !! Slides 
 |-
+|-
+
+|-
+| #107
+| Aug-5, 2024
+| [https://www.youtube.com/watch?v=vBY4jR0sl_Q The (stable) path towards high-performance quantum networks]
+| Krister Shalm, Ph.D.
+| Slides
+|-
+| #106
+| Jul-31, 2024
+| What is a clock and what can we do with it?
+| Pauli Erker, Ph.D.
+| [https://drive.google.com/file/d/1uwHFlANZx1yNmIeRTdu4HYQbgda8t8hx/view?usp=drive_link Slides]
+|-
+| #105
+| Jul-17, 2024
+| [https://www.youtube.com/watch?v=ll5aF-oN-YE Race Conditions and Exactly Once Semantics In Distributed Systems]
+| Paul Borrill, Ph.D.
+| [https://drive.google.com/file/d/1VlkKtfPgC7E7LXISdC54pntjwvkdFhTD/view?usp=sharing Slides]
+|-
+| #104
+| Jul-3, 2024
+| [https://www.youtube.com/watch?v=yScnZ28SR_w Latest Trends in Crystals & Oscillators]
+| Madura Fontaine
+| [https://drive.google.com/file/d/1UQbfySDCN_Yu4NjE2sXU3WCA5J51-1jc/view?usp=sharing Slides]
+|-
+| #103
+| Jun-19, 2024
+| [https://www.youtube.com/watch?v=idTguOB77qU Synchronization Use Cases and Requirements for Data Center Network]
+| Liuyan Han, Ph.D.
+| [https://docs.google.com/presentation/d/11tXQ5C3QTkH3NFm5xTnRyWMGw-Aj9wFs/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+|-
+| #102
+| Jun-05, 2024
+| [https://www.youtube.com/watch?v=QSJAEjFbqas A Façade of Newtonianism in Networking and it’s Consequences]
+| Paul Borrill, Ph.D.
+| [https://drive.google.com/file/d/12MmAgaxQuUEZ4kmEw__eJkPzLyhByso-/view?usp=sharing Slides]
+|-
+| #101
+| May-22, 2024
+| [https://www.youtube.com/watch?v=afhCGW8neRE Does Accurate Time Matter for Tasks that need Consensus?]
+| Ken Birman, Ph.D.
+| [https://docs.google.com/presentation/d/1qkp_6FwoINUjiiCEnt6U-umGMQtZe2YZ/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+|-
+| #100
+| May-8, 2024
+| [https://www.youtube.com/watch?v=V_D5Af-YLSM PTP: There at the Beginning]
+| John Eidson, Ph.D., Kang Lee, Doug Arnold, Ph.D.
+| [https://drive.google.com/file/d/17xgPMDQ4iSSaaYqz7kBtyMnMb9L4BPv9/view?usp=sharing Slides]
+|-
+| #99
+| Apr-24, 2024
+| [https://www.youtube.com/watch?v=Rp_d0E0K3KE Real-World Optical Timekeeping]
+| Marty Boyd, Ph.D.
+| [https://drive.google.com/file/d/121Z-g-3GdvQClJQL_x9y7IM4rjEC0IAF/view?usp=sharing Slides]
+|-
+| #98
+| Apr-10, 2024
+| [https://www.youtube.com/watch?v=3DCpzntiZ_Y Clock Coherence: from Terrestrial Microdatacenters to Interstellar Attoprobeswarms]
+| Paul Borrill, Ph.D.
+| [https://drive.google.com/file/d/1LtrQROT7HAcPHAVJ3Uu8BnmAJQ0nmWE5/view?usp=sharing Slides]
+|-
+| #97
+| Mar-27, 2024
+| [https://www.youtube.com/watch?v=P2jTIdlXByQ The future of UT1 vs UTC]
+| Patrizia Tavella, Ph.D.
+| [https://docs.google.com/presentation/d/1z9t9stZvrqVjmtDmyGRoGNBasBilt6RX/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+|-
+| #96
+| Mar-13, 2024
+| [https://www.youtube.com/watch?v=GqyVA5EtVR4 What is Time?]
+| Demetrios Matsakis, Ph.D.
+| [https://docs.google.com/presentation/d/1ViiniuINJPJRI7fo1dHe25HjbSFhYXqf/edit?usp=sharing&ouid=104727018165459345315&rtpof=true&sd=true Slides]
+|-
+| #95
+| Feb-28, 2024
+| [https://www.youtube.com/watch?v=AQHYJOfL7Lo Reliable, Fast Failure Detection with Deterministic Interactions in Datacenters]
+| Davide Rovelli
+| [https://drive.google.com/file/d/1y91mD7zIzwMeHkigHD18oudCiF2qx8oL/view?usp=sharing Slides]
+|-
+| #94
+| Feb-14, 2024
+| [https://www.youtube.com/watch?v=eDfLnSRVc5E Precision Data Movement]
+| Dan Biederman
+| [https://drive.google.com/file/d/1-XvvyatDnU-JIeQX4hMHb2B3G7e0-QUL/view?usp=sharing Slides]
 |-
 | #93
 | Jan-31, 2024
@@ -229,7 +310,7 @@ Dial in
 |-
 | #91
 | Jan-03, 2024
-| [https://opencompute-org.zoom.us/rec/play/yaQoTC0p_O1BoD5teTp-fjILN0xcFk63jeBT6eg_38-nX-PPynd_9yXSQ6VXiWn0lywykmRNCKusCt2J.xfTJAbXEAGlSWkH7?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=rl0WP5G8_oGITMjiUVMN68noSiQ09kNV&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2Fa7aZ1CcfbS6vVSiNnJl8tW5P18PY4HWK9sdsZdN85rgKYLLhG0zKHv2cmtyFnNMK.VTWqgehs1rmPfHt_%3Fpwd%3Drl0WP5G8_oGITMjiUVMN68noSiQ09kNV Precision Timekeeping Applications Discussion for Optical Atomic Clocks]
+| [https://www.youtube.com/watch?v=rfOZSQ3uk08 Precision Timekeeping Applications Discussion for Optical Atomic Clocks]
 | Judith Olson, Ph.D.
 | [https://drive.google.com/file/d/1xnih8QwdoUMZ9akEeDFYrIOJ8OUYKJLd/view?usp=sharing Slides]
 
@@ -242,21 +323,21 @@ Dial in
 |-
 | #90
 | Dec-20, 2023
-| [https://opencompute-org.zoom.us/rec/share/CHpK50G-nnNOj-NIcalGSa9ZDHCCWVSWzg61BwFghuO2_c4ns9VXcfoGr9XOr3M6.KPwSaKpRtXFdbLXH?startTime=1703098102000&pwd=BnBCNHz-j4AmSU5ZYK33-6eeqh1R95Fm Atomic Clocks – Quantum theory in action for 80 years and counting]
+| [https://www.youtube.com/watch?v=_qrIOTcakdY Atomic Clocks – Quantum theory in action for 80 years and counting]
 | David Chandler
 | [https://drive.google.com/file/d/1toyLLtwsKgTuVTfydHN6WVdl_L9K3Ic7/view?usp=sharing Slides]
 
 |-
 | #89
 | Dec-06, 2023
-| [https://opencompute-org.zoom.us/rec/share/2lad12rw_dW-prbBT6981ROdLTeGEVkzVtsJOcxhawZA2vohHy4TzbZw7DcAmTil.mJiI83pXshw6ZMCc?pwd=BoYC9ve4zfFUPZw3-ltH7iHt3S3G4fkP 5G PNT Using TV Transmitters]
+| [https://www.youtube.com/watch?v=ek_9IdbqOPw 5G PNT Using TV Transmitters]
 | Stefan Maier
 | [https://drive.google.com/file/d/1_xuypHoWuIwGeze2a-fSZrpCwFGh_1hA/view?usp=drive_link Slides]
 
 |-
 | #88
 | Nov-22, 2023
-| [https://opencompute-org.zoom.us/rec/play/l65hnICrPXV3TaH4he_Naf2QJVOeufy3yJa4kclmCOrKRDJxueq2nf9UTXiTWD7unH8a5Lg9KXZIGpCr.aScLUz6Txz4y_OwM?canPlayFromShare=true&from=my_recording&continueMode=true&pwd=lsn712xLW8RBYB-TWtHUKVgsekrtTwq-&componentName=rec-play&originRequestUrl=https%3A%2F%2Fopencompute-org.zoom.us%2Frec%2Fshare%2FpYIZEUNsOemmiNflzqkwrdJOyiJoXVN3natjMk20YHGcMfMDtAO6SUTl4mc_eTuX.Z-I6encFATlB8nuw%3Fpwd%3Dlsn712xLW8RBYB-TWtHUKVgsekrtTwq- Avnu Alliance: TSN Testing & Certification programs] 
+| [https://www.youtube.com/watch?v=K4fGIVo1GZU Avnu Alliance: TSN Testing & Certification programs] 
 | Dave Cavalcanti & Genio Kronauer
 | [https://drive.google.com/file/d/1PJOw1bpWK9vZ5RqJ9Tt3dEU6umRUv7kr/view?usp=drive_link Slides]
 
@@ -680,7 +761,7 @@ Dial in
 | #29
 | Aug-25, 2021
 | [https://www.youtube.com/watch?v=MUhEbmjAweA Fearless Global Transactions using Clock Synchronization in CockroachDB]
-| Nathan VanBenschoten
+| Nathan Van Benschoten
 | [https://drive.google.com/file/d/1otcpgZa4eXwfkcTTRgiOT_SqrkogOeZh/view?usp=sharing Slides]
 
 |-
