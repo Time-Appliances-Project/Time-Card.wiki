@@ -181,6 +181,18 @@ Dial in
 ! Date !! Topics !! Speakers 
 
 |-
+| #112
+| <font color="green">Oct-8, 2024</font>
+| <font color="green">Precision Frequency and Time Measurement over Packet Networks with the PCIe Common Clock</font>
+| <font color="green">Simon Kennedy</font>
+
+|-
+| #111
+| <font color="green">Sep-25, 2024</font>
+| <font color="green"></font>
+| <font color="green">Francisco Girela Lopez, Ph.D.</font>
+
+|-
 | #110
 | <font color="green">Sep-11, 2024</font>
 | <font color="green">Free-space optical time transfer: Principles and Applications</font>
@@ -191,12 +203,6 @@ Dial in
 | <font color="green">Aug-28, 2024</font>
 | <font color="green">Time-Based Computation in LLMs using SNNs</font>
 | <font color="green">Jason Eshraghian, Ph.D.</font>
-
-|-
-| #108
-| <font color="green">Aug-14, 2024</font>
-| <font color="green">Hybrid Machine Learning Fusion Architecture for PNT Situational Awareness</font>
-| <font color="green">Stanley Radzevicius, Ph.D.</font>
 
 |}
 
@@ -211,6 +217,13 @@ Dial in
 |-
 
 |-
+| #108
+| Aug-14, 2024
+| [https://www.youtube.com/watch?v=Mr8ZT9hVN8M Hybrid Machine Learning Fusion Architecture for PNT Situational Awareness]
+| Stanley Radzevicius, Ph.D.
+| Slides
+
+|-
 | #107
 | Aug-5, 2024
 | [https://www.youtube.com/watch?v=vBY4jR0sl_Q The (stable) path towards high-performance quantum networks]
@@ -219,7 +232,7 @@ Dial in
 |-
 | #106
 | Jul-31, 2024
-| What is a clock and what can we do with it?
+| [https://www.youtube.com/watch?v=H9bzQYnTfeM What is a clock and what can we do with it?]
 | Pauli Erker, Ph.D.
 | [https://drive.google.com/file/d/1uwHFlANZx1yNmIeRTdu4HYQbgda8t8hx/view?usp=drive_link Slides]
 |-
@@ -291,9 +304,9 @@ Dial in
 |-
 | #94
 | Feb-14, 2024
-| [https://www.youtube.com/watch?v=eDfLnSRVc5E Precision Data Movement]
+| [https://www.youtube.com/watch?v=Mi418LzynhA Precision Data Movement]
 | Dan Biederman
-| [https://drive.google.com/file/d/1-XvvyatDnU-JIeQX4hMHb2B3G7e0-QUL/view?usp=sharing Slides]
+| [https://drive.google.com/file/d/11ToEkmXtAJQ6hT2UE4a4zJN0uPKP-6Wy/view?usp=sharing Slides]
 |-
 | #93
 | Jan-31, 2024
