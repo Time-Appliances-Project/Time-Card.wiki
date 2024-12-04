@@ -350,11 +350,12 @@ sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
 
 
 
-**PCIe PTM Capable Host Controller**| **Time Card Version** |**Results**
-|-------------------------|-----------------------|-----------------------|
-| **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v31 Time Card LitePCIe`| TODO |
-| **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v15 Time Card Production LitePCIe`| TODO |
-| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)** | `v31 Time Card LitePCIe`| NO TGPIO |
-| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)** | `v15 Time Card Production LitePCIe`| NO TGPIO |
+| **Chipset/Device**                                  | **lspci printout**                                                                                               | **Time Card Version**                 | **Results** |
+|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------------|
+| **Intel® Z690 Chipset (ROG STRIX Z690-I)**          | `00:00.0 Host bridge: Intel Corporation Device 4630 (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation Device 460d (rev 05)` | `v31 Time Card LitePCIe`              | TODO        |
+| **Intel® Z690 Chipset (ROG STRIX Z690-I)**          | `00:00.0 Host bridge: Intel Corporation Device 4630 (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation Device 460d (rev 05)` | `v15 Time Card Production LitePCIe`   | TODO        |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  |                                                                                                                  | `v31 Time Card LitePCIe`              | NO TGPIO    |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  |                                                                                                                  | `v15 Time Card Production LitePCIe`   | NO TGPIO    |
+
 
 
