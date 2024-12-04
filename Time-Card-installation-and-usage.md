@@ -336,6 +336,28 @@ sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
 
 With correct working PTM the print out of phy2sys should show **delay 0 +/-**.
 
+Example with PTM:
+```
+phc2sys[4503.063]: CLOCK_REALTIME rms 26 max 40 freq -17250 +/- 17 delay 0+/- 0
+phc2sys[4503.564]: CLOCK_REALTIME rms 46 max 85 freq -17346 +/- 17 delay 0+/- 0
+phc2sys[4504.066]: CLOCK_REALTIME rms 25 max 54 freq -17316 +/- 25 delay 0+/- 0
+phc2sys[4504.567]: CLOCK_REALTIME rms 29 max 53 freq -17277 +/- 24 delay 0+/- 0
+phc2sys[4505.069]: CLOCK_REALTIME rms 29 max 63 freq -17219 +/- 20 delay 0+/- 0
+phc2sys[4505.570]: CLOCK_REALTIME rms 27 max 53 freq -17253 +/- 18 delay 0+/- 0
+phc2sys[4506.072]: CLOCK_REALTIME rms 24 max 40 freq -17247 +/- 21 delay 0+/- 0
+phc2sys[4506.573]: CLOCK_REALTIME rms 32 max 49 freq -17284 +/- 22 delay 0+/- 0
+phc2sys[4507.075]: CLOCK_REALTIME rms 18 max 32 freq -17280 +/- 16 delay 0+/- 0
+phc2sys[4507.577]: CLOCK_REALTIME rms 28 max 48 freq -17289 +/- 26 delay 0+/- 0
+phc2sys[4508.078]: CLOCK_REALTIME rms 31 max 54 freq -17252 +/- 27 delay 0+/- 0
+phc2sys[4508.579]: CLOCK_REALTIME rms 20 max 40 freq -17268 +/- 14 delay 0+/- 0
+phc2sys[4509.081]: CLOCK_REALTIME rms 30 max 48 freq -17243 +/- 24 delay 0+/- 0
+phc2sys[4509.583]: CLOCK_REALTIME rms 31 max 52 freq -17291 +/- 25 delay 0+/- 0
+phc2sys[4510.084]: CLOCK_REALTIME rms 24 max 37 freq -17275 +/- 20 delay 0+/- 0
+phc2sys[4510.586]: CLOCK_REALTIME rms 21 max 37 freq -17273 +/- 19 delay 0+/- 0
+phc2sys[4511.087]: CLOCK_REALTIME rms 27 max 62 freq -17235 +/- 19 delay 0+/- 0
+phc2sys[4511.589]: CLOCK_REALTIME rms 23 max 36 freq -17272 +/- 19 delay 0+/- 0
+```
+
 ### Time Card PTM Test Results
 
 Tests below were executed with the following driver version of following commit: [bdbde83](https://github.com/opencomputeproject/Time-Appliance-Project/tree/bdbde831fd0836f391497dac905b3fb4a89536be/Time-Card/DRV)
