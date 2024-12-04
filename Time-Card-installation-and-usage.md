@@ -336,5 +336,13 @@ sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
 
 With correct working PTM the print out of phy2sys should show **delay 0 +/-**.
 
+### Time Card PTM Test Results
+
+**PCIe PTM Capable Host Controller**| **Time Card Version** |**Results**
+|-------------------------|-----------------------|-----------------------|
+| **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v31 Time Card LitePCIe`| TODO |
+| **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v15 Time Card Production LitePCIe`| TODO |
+| **Intel® WM590 Chipset(ASUS NUC 11 Extreme Kit)** | `v31 Time Card LitePCIe`| TODO |
+| **Intel® WM590 Chipset(ASUS NUC 11 Extreme Kit)** | `v15 Time Card Production LitePCIe`| TODO |
 
 
