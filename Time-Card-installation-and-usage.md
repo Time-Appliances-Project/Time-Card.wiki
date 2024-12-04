@@ -327,7 +327,59 @@ Also make sure you have a newer version of linuxptp installed. (e.g. v4.3 https:
 
 Other time services should be stopped.
 
-Following commands can be used:
+With the lspci command you can see the Capabilities: [1ac v1] Precision Time Measurement:
+
+```
+01:00.0 Memory controller: Facebook, Inc. Device 0400 (rev 02)
+	Subsystem: Xilinx Corporation Device 0007
+	Control: I/O- Mem+ BusMaster+ SpecCycle- MemWINV- VGASnoop- ParErr- Stepping- SERR- FastB2B- DisINTx-
+	Status: Cap+ 66MHz- UDF- FastB2B- ParErr- DEVSEL=fast >TAbort- <TAbort- <MAbort- >SERR- <PERR- INTx-
+	Latency: 0, Cache Line Size: 64 bytes
+	Region 0: Memory at 74000000 (32-bit, non-prefetchable) [size=64M]
+	Capabilities: [40] Power Management version 3
+		Flags: PMEClk- DSI- D1- D2- AuxCurrent=0mA PME(D0+,D1+,D2+,D3hot+,D3cold-)
+		Status: D0 NoSoftRst+ PME-Enable- DSel=0 DScale=0 PME-
+	Capabilities: [60] Express (v2) Endpoint, MSI 00
+		DevCap:	MaxPayload 512 bytes, PhantFunc 0, Latency L0s <64ns, L1 unlimited
+			ExtTag- AttnBtn- AttnInd- PwrInd- RBE+ FLReset- SlotPowerLimit 75.000W
+		DevCtl:	CorrErr- NonFatalErr- FatalErr- UnsupReq-
+			RlxdOrd+ ExtTag- PhantFunc- AuxPwr- NoSnoop+
+			MaxPayload 256 bytes, MaxReadReq 512 bytes
+		DevSta:	CorrErr- NonFatalErr+ FatalErr+ UnsupReq+ AuxPwr- TransPend-
+		LnkCap:	Port #0, Speed 2.5GT/s, Width x1, ASPM L0s, Exit Latency L0s unlimited
+			ClockPM- Surprise- LLActRep- BwNot- ASPMOptComp-
+		LnkCtl:	ASPM Disabled; RCB 64 bytes Disabled- CommClk+
+			ExtSynch- ClockPM- AutWidDis- BWInt- AutBWInt-
+		LnkSta:	Speed 2.5GT/s (ok), Width x1 (ok)
+			TrErr- Train- SlotClk+ DLActive- BWMgmt- ABWMgmt-
+		DevCap2: Completion Timeout: Range B, TimeoutDis-, NROPrPrP-, LTR-
+			 10BitTagComp-, 10BitTagReq-, OBFF Not Supported, ExtFmt-, EETLPPrefix-
+			 EmergencyPowerReduction Not Supported, EmergencyPowerReductionInit-
+			 FRS-, TPHComp-, ExtTPHComp-
+			 AtomicOpsCap: 32bit- 64bit- 128bitCAS-
+		DevCtl2: Completion Timeout: 50us to 50ms, TimeoutDis-, LTR-, OBFF Disabled
+			 AtomicOpsCtl: ReqEn-
+		LnkCtl2: Target Link Speed: 2.5GT/s, EnterCompliance- SpeedDis-
+			 Transmit Margin: Normal Operating Range, EnterModifiedCompliance- ComplianceSOS-
+			 Compliance De-emphasis: -6dB
+		LnkSta2: Current De-emphasis Level: -3.5dB, EqualizationComplete-, EqualizationPhase1-
+			 EqualizationPhase2-, EqualizationPhase3-, LinkEqualizationRequest-
+	Capabilities: [9c] MSI-X: Enable+ Count=64 Masked-
+		Vector table: BAR=0 offset=00002000
+		PBA: BAR=0 offset=00001808
+	Capabilities: [100 v1] Device Serial Number 00-00-00-00-00-00-00-00
+	Capabilities: [1ac v1] Precision Time Measurement
+		PTMCap: Requester:+ Responder:- Root:-
+		PTMClockGranularity: 8ns
+		PTMControl: Enabled:+ RootSelected:-
+		PTMEffectiveGranularity: 4ns
+	Kernel driver in use: ptp_ocp
+	Kernel modules: ptp_ocp
+```
+
+
+
+Following commands can be used to synchronize the host:
 ```
 sudo systemctl stop systemd-timesyncd.service
 sudo phc_ctl /dev/ptp2 set
@@ -378,9 +430,9 @@ Following measurement setup was used:
 | **Chipset/Device**                                  | **lspci printout**                                                                                               | **Time Card Version**                 | **Results** |
 |-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------------|
 | **Intel® Z690 Chipset (ROG STRIX Z690-I)**          | `00:00.0 Host bridge: Intel Corporation Device 4630 (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation Device 460d (rev 05)` | `v31 Time Card LitePCIe`              | ![Time Card with PTM an TGPIO](https://github.com/opencomputeproject/Time-Appliance-Project/blob/master/Time-Card/images/Measurements/PTM/TimeCardLitePCIe_TGPIO.png)        |
-| **Intel® Z690 Chipset (ROG STRIX Z690-I)**          | `00:00.0 Host bridge: Intel Corporation Device 4630 (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation Device 460d (rev 05)` | `v15 Time Card Production LitePCIe`   | TODO        |
-| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  |                                                                                                                  | `v31 Time Card LitePCIe`              | NO TGPIO    |
-| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  |                                                                                                                  | `v15 Time Card Production LitePCIe`   | NO TGPIO    |
+| **Intel® Z690 Chipset (ROG STRIX Z690-I)**          | `00:00.0 Host bridge: Intel Corporation Device 4630 (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation Device 460d (rev 05)` | `v15 Time Card Production LitePCIe`   | ![Celecstica Time Card with PTM an TGPIO](https://github.com/opencomputeproject/Time-Appliance-Project/blob/master/Time-Card/images/Measurements/PTM/TimeCardPLitePCIe_TGPIO.png) |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  | `00:00.0 Host bridge: Intel Corporation 11th Gen Core Processor Host Bridge/DRAM Registers (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation 11th Gen Core Processor PCIe Controller #1 (rev 05)` | `v31 Time Card LitePCIe`                                                                                                                 | NO TGPIO on the Host             |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)**  |  `00:00.0 Host bridge: Intel Corporation 11th Gen Core Processor Host Bridge/DRAM Registers (rev 05)`<br>`00:01.0 PCI bridge: Intel Corporation 11th Gen Core Processor PCIe Controller #1 (rev 05)`                                                                                                                 | `v15 Time Card Production LitePCIe`   | NO TGPIO on the Host |
 
 
 
