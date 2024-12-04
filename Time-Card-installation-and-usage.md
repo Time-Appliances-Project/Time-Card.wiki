@@ -369,6 +369,9 @@ sudo phc_ctl /dev/ptp2 set
 sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
 ```
 
+Following measurement setup was used: 
+
+![PTM Measurement Setup](https://github.com/opencomputeproject/Time-Appliance-Project/blob/master/Time-Card/images/PTM_Setup.png)
 
 
 
