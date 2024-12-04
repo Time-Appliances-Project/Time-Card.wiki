@@ -338,11 +338,23 @@ With correct working PTM the print out of phy2sys should show **delay 0 +/-**.
 
 ### Time Card PTM Test Results
 
+Tests below were executed with the following driver version of following commit: [bdbde83](https://github.com/opencomputeproject/Time-Appliance-Project/tree/bdbde831fd0836f391497dac905b3fb4a89536be/Time-Card/DRV)
+
+After loading the driver following commands were used:
+```
+sudo systemctl stop systemd-timesyncd.service
+sudo phc_ctl /dev/ptp2 set
+sudo phc2sys -c CLOCK_REALTIME -s /dev/ptp2 -O 0 -R 16 -u 8 -m
+```
+
+
+
+
 **PCIe PTM Capable Host Controller**| **Time Card Version** |**Results**
 |-------------------------|-----------------------|-----------------------|
 | **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v31 Time Card LitePCIe`| TODO |
 | **Intel® Z690 Chipset (ROG STRIX Z690-I)**| `v15 Time Card Production LitePCIe`| TODO |
-| **Intel® WM590 Chipset(ASUS NUC 11 Extreme Kit)** | `v31 Time Card LitePCIe`| TODO |
-| **Intel® WM590 Chipset(ASUS NUC 11 Extreme Kit)** | `v15 Time Card Production LitePCIe`| TODO |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)** | `v31 Time Card LitePCIe`| NO TGPIO |
+| **Intel® WM590 Chipset (ASUS NUC 11 Extreme Kit)** | `v15 Time Card Production LitePCIe`| NO TGPIO |
 
 
