@@ -99,6 +99,7 @@ CONFIG_I2C_OCORES=m
 CONFIG_IKCONFIG=y
 CONFIG_EEPROM_AT24=m
 CONFIG_SYSTEM_TRUSTED_KEYS=""
+CONFIG_DEBUG_INFO_BTF=n
 ```
 
 if you are enabling TGPIO and PTM, select the following in addition
@@ -111,7 +112,6 @@ additionally for for Ubuntu
 ```
 CONFIG_SYSTEM_TRUSTED_KEYS=""
 CONFIG_SYSTEM_REVOCATION_KEYS=""
-CONFIG_DEBUG_INFO_BTF=n
 ```
 
 run make prepare again and select "y" for CONFIG_IKCONFIG_PROC and select default (just press Enter) for any other question
