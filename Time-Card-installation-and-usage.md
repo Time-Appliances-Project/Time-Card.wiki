@@ -27,7 +27,7 @@ sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -
 1. Copy latest github
 ```
 cd ~
-git clone https://github.com/opencomputeproject/Time-Appliance-Project
+git clone https://github.com/Time-Appliances-Project/Time-Card.git
 ```
 
 2. Install the latest kernel keys and reboot
